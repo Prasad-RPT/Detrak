@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_sg_button_instance">
+    <sys_sg_button_instance action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <button display_value="Delete Swipe (Sync)">2faa10d12b89f610c692feb2f291bfc6</button>
+        <color_theme/>
+        <description/>
+        <disable_offline>false</disable_offline>
+        <field_name/>
+        <icon/>
+        <label>Delete</label>
+        <location>leading_swipe</location>
+        <name>Delete (Sync)</name>
+        <order/>
+        <parent>a3aa10d12b89f610c692feb2f291bfc3</parent>
+        <parent_table>sys_sg_master_item</parent_table>
+        <sys_class_name>sys_sg_button_instance</sys_class_name>
+        <sys_created_by>prasad.n</sys_created_by>
+        <sys_created_on>2025-11-05 09:12:54</sys_created_on>
+        <sys_id>a7aa10d12b89f610c692feb2f291bfc9</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Delete (Sync)</sys_name>
+        <sys_package display_value="DeTrak" source="x_rptp_detrak">9be990512b89f610c692feb2f291bf19</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="DeTrak">9be990512b89f610c692feb2f291bf19</sys_scope>
+        <sys_update_name>sys_sg_button_instance_a7aa10d12b89f610c692feb2f291bfc9</sys_update_name>
+        <sys_updated_by>prasad.n</sys_updated_by>
+        <sys_updated_on>2025-11-05 09:12:54</sys_updated_on>
+        <table/>
+    </sys_sg_button_instance>
+    <sys_translated_text action="delete_multiple" query="documentkey=a7aa10d12b89f610c692feb2f291bfc9"/>
+</record_update>

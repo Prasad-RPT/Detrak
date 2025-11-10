@@ -1,0 +1,157 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_ws_operation">
+    <sys_ws_operation action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <consumes>application/json,application/xml,text/xml</consumes>
+        <consumes_customized>false</consumes_customized>
+        <default_operation_uri/>
+        <enforce_acl>cf9d01d3e73003009d6247e603f6a990</enforce_acl>
+        <http_method>POST</http_method>
+        <name>Commit</name>
+        <operation_script><![CDATA[(function process(/*RESTAPIRequest*/ request, /*RESTAPIResponse*/ response) {
+    var result = {
+        status: '',
+        message: '',
+        collisions: [],
+        skipped: [],
+        committed: false,
+        imported_count: 0
+    };
+
+    try {
+        if (!request.body || !request.body.data) {
+            result.status = 'error';
+            result.message = 'Invalid or empty request body.';
+            return result;
+        }
+
+        var body = request.body.data;
+
+        // ]]>🔹<![CDATA[ Inputs
+        var xmlData = body.xmlData;
+        var updateSetSysId = body.updateSetSysId || '';
+        var sourceInstanceUrl = body.sourceInstanceUrl || '';
+        var sourceUsername = body.sourceUsername || '';
+        var sourcePassword = body.sourcePassword || '';
+
+        if (!xmlData) {
+            result.status = 'error';
+            result.message = 'xmlData field missing in payload.';
+            return result;
+        }
+
+        // ]]>🔹<![CDATA[ Step 1: Check Import Limit
+        var agg = new GlideAggregate('sys_update_set');
+        agg.addAggregate('COUNT');
+        agg.addQuery('state', '!=', 'Committed');
+        agg.query();
+        if (agg.next()) {
+            result.imported_count = parseInt(agg.getAggregate('COUNT'), 10) || 0;
+        }
+
+        if (result.imported_count >= 10) {
+            result.status = 'limit_reached';
+            result.message = 'Import limit (10) reached. Commit or clear existing imported update sets.';
+            return result;
+        }
+
+        // ]]>🔹<![CDATA[ Step 2: Import Update Set XML
+        var importer = new GlideImportSetXML();
+        importer.importFromXML(xmlData);
+
+        var us = new GlideRecord('sys_update_set');
+        us.orderByDesc('sys_created_on');
+        us.setLimit(1);
+        us.query();
+
+        if (!us.next()) {
+            result.status = 'error';
+            result.message = 'Import complete but no update set found.';
+            return result;
+        }
+
+        result.update_set_name = String(us.name);
+        result.sys_id = String(us.sys_id);
+
+        // ]]>🔹<![CDATA[ Step 3: Preview the imported set
+        var previewer = new GlideUpdateSetPreviewer();
+        previewer.preview(us.sys_id);
+
+        // ]]>🔹<![CDATA[ Step 4: Detect collisions/skipped
+        var prob = new GlideRecord('sys_update_preview_problem');
+        prob.addQuery('update_set', us.sys_id);
+        prob.query();
+
+        while (prob.next()) {
+            var type = String(prob.problem_type);
+            var desc = String(prob.description || prob.name || '');
+            if (type === 'Collision')
+                result.collisions.push(desc);
+            else
+                result.skipped.push(type + ': ' + desc);
+        }
+
+        var collisionCount = result.collisions.length;
+        var skippedCount = result.skipped.length;
+
+        // ]]>🔹<![CDATA[ Step 5: Commit if clean
+        if (collisionCount === 0 && skippedCount === 0) {
+            var worker = new GlideUpdateSetCommitWorker();
+            worker.setUpdateSet(us.sys_id);
+            worker.start();
+
+            result.status = 'success';
+            result.message = 'Committed successfully (no collisions/skipped).';
+            result.committed = true;
+        } else {
+            result.status = 'collision_detected';
+            result.message = 'Collisions/skipped found — not committed.';
+            result.committed = false;
+        }
+
+        // ]]>🔹<![CDATA[ Step 6: Log to x_rptp_detrak_collision_logger
+        var log = new GlideRecord('x_rptp_detrak_collision_logger');
+        log.initialize();
+        log.updateset_sysid = updateSetSysId;
+        log.update_set_name = result.update_set_name;
+        log.sys_id = us.sys_id;
+        log.status = result.status;
+        log.source_instnace = sourceInstanceUrl;
+        log.skipped_count = skippedCount;
+        log.commited = result.committed;
+        log.collision_count = collisionCount;
+        log.colliosions = JSON.stringify(result.collisions);
+        log.insert();
+
+    } catch (e) {
+        result.status = 'error';
+        result.message = e.message || e.toString();
+    }
+
+    return result;
+})(request, response);
+]]></operation_script>
+        <operation_uri>/api/x_rptp_detrak/deploy/commit</operation_uri>
+        <produces>application/json,application/xml,text/xml</produces>
+        <produces_customized>false</produces_customized>
+        <relative_path>/commit</relative_path>
+        <request_example/>
+        <requires_acl_authorization>true</requires_acl_authorization>
+        <requires_authentication>true</requires_authentication>
+        <requires_snc_internal_role>true</requires_snc_internal_role>
+        <short_description/>
+        <sys_class_name>sys_ws_operation</sys_class_name>
+        <sys_created_by>prasad.n</sys_created_by>
+        <sys_created_on>2025-11-10 07:38:53</sys_created_on>
+        <sys_id>9f05f1be2b45f210c692feb2f291bf1e</sys_id>
+        <sys_mod_count>2</sys_mod_count>
+        <sys_name>Commit</sys_name>
+        <sys_package display_value="DeTrak" source="x_rptp_detrak">9be990512b89f610c692feb2f291bf19</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="DeTrak">9be990512b89f610c692feb2f291bf19</sys_scope>
+        <sys_update_name>sys_ws_operation_9f05f1be2b45f210c692feb2f291bf1e</sys_update_name>
+        <sys_updated_by>prasad.n</sys_updated_by>
+        <sys_updated_on>2025-11-10 07:47:06</sys_updated_on>
+        <web_service_definition display_value="Deploy">d0053d7e2b45f210c692feb2f291bf50</web_service_definition>
+        <web_service_version/>
+    </sys_ws_operation>
+</record_update>

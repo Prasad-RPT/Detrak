@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element db_object_id="422d6df22b05f210c692feb2f291bfd0" label="Instances" max_length="40" name="x_rptp_detrak_instances" type="collection">
+        <element label="Instance URL" max_length="100" name="instance_url" type="url"/>
+        <element label="Name of the Instance" max_length="100" name="name_of_the_instance" type="string"/>
+        <element label="Password" max_length="255" name="password" type="password2"/>
+        <element choice="1" label="Type" max_length="100" name="type" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Developement" sequence="0" value="developement"/>
+                <element inactive_on_update="false" label="Test" sequence="1" value="test"/>
+                <element inactive_on_update="false" label="UAT" sequence="2" value="uat"/>
+                <element inactive_on_update="false" label="Production" sequence="3" value="production"/>
+            </choice>
+        </element>
+        <element label="UserName" max_length="100" name="username" type="string"/>
+    </element>
+</database>

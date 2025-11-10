@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element db_object_id="65a571322b85f210c692feb2f291bfde" label="Collision Logger" max_length="40" name="x_rptp_detrak_collision_logger" type="collection">
+        <element label="Colliosions" max_length="100000" name="colliosions" type="string"/>
+        <element label="Collision Count" max_length="40" name="collision_count" type="integer"/>
+        <element label="Commited" max_length="40" name="commited" type="boolean"/>
+        <element label="Skipped Count" max_length="40" name="skipped_count" type="integer"/>
+        <element label="Source Instnace" max_length="40" name="source_instnace" type="string"/>
+        <element label="Status" max_length="40" name="status" type="string"/>
+        <element label="UpdateSet SysID" max_length="40" name="updateset_sysid" type="string"/>
+        <element label="Update Set Name" max_length="100" name="update_set_name" type="string"/>
+    </element>
+</database>

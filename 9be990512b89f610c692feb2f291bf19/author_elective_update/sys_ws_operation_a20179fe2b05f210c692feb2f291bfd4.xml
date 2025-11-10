@@ -1,0 +1,282 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_ws_operation">
+    <sys_ws_operation action="DELETE">
+        <active>true</active>
+        <consumes>application/json,application/xml,text/xml</consumes>
+        <consumes_customized>false</consumes_customized>
+        <default_operation_uri/>
+        <enforce_acl>cf9d01d3e73003009d6247e603f6a990</enforce_acl>
+        <http_method>POST</http_method>
+        <name>Deploy</name>
+        <operation_script><![CDATA[(function process(/*RESTAPIRequest*/ request, /*RESTAPIResponse*/ response) {
+    var result = {
+        status: '',
+        message: '',
+        collisions: [],
+        skipped: [],
+        committed: false,
+        imported_count: 0
+    };
+
+    try {
+        if (!request.body || !request.body.data) {
+            result.status = 'error';
+            result.message = 'Empty or invalid request body.';
+            return result;
+        }
+
+        var body = request.body.data;
+        var xmlData = body.xmlData;
+        var sourceUpdateSetId = body.updateSetSysId || '';
+
+        if (!xmlData) {
+            result.status = 'error';
+            result.message = 'Missing XML data (xmlData is required).';
+            return result;
+        }
+
+        // ]]>🔹<![CDATA[ Step 1: Enforce 10 import limit
+        var ga = new GlideAggregate('sys_update_set');
+        ga.addAggregate('COUNT');
+        ga.addQuery('state', '!=', 'Committed');
+        ga.query();
+        if (ga.next()) {
+            result.imported_count = parseInt(ga.getAggregate('COUNT'), 10) || 0;
+        }
+
+        if (result.imported_count >= 10) {
+            result.status = 'limit_reached';
+            result.message = 'Import limit (10) reached. Commit or clear existing imported update sets before importing more.';
+            return result;
+        }
+
+        // ]]>🔹<![CDATA[ Step 2: Import the XML
+        var importer = new GlideImportSetXML();
+        importer.importFromXML(xmlData);
+
+        // ]]>🔹<![CDATA[ Step 3: Identify the newly imported update set
+        var us = new GlideRecord('sys_update_set');
+        us.orderByDesc('sys_created_on');
+        us.setLimit(1);
+        us.query();
+
+        if (!us.next()) {
+            result.status = 'error';
+            result.message = 'No update set found after import.';
+            return result;
+        }
+
+        result.update_set = String(us.name);
+        result.sys_id = String(us.sys_id);
+        result.source_update_set_id = sourceUpdateSetId;
+
+        // ]]>🔹<![CDATA[ Step 4: Preview
+        var previewer = new GlideUpdateSetPreviewer();
+        previewer.preview(us.sys_id);
+
+        // ]]>🔹<![CDATA[ Step 5: Check collisions/skipped
+        var pp = new GlideRecord('sys_update_preview_problem');
+        pp.addQuery('update_set', us.sys_id);
+        pp.query();
+
+        while (pp.next()) {
+            var type = String(pp.problem_type);
+            var desc = String(pp.description || pp.name || '');
+            if (type == 'Collision')
+                result.collisions.push(desc);
+            else
+                result.skipped.push(type + ': ' + desc);
+        }
+
+        // ]]>🔹<![CDATA[ Step 6: Commit only if clean
+        if (result.collisions.length === 0 && result.skipped.length === 0) {
+            var worker = new GlideUpdateSetCommitWorker();
+            worker.setUpdateSet(us.sys_id);
+            worker.start();
+
+            result.status = 'success';
+            result.message = 'Update Set committed successfully (no collisions/skipped).';
+            result.committed = true;
+        } else {
+            result.status = 'collision_detected';
+            result.message = 'Collisions or skipped records found — not committed.';
+        }
+
+    } catch (e) {
+        result.status = 'error';
+        result.message = e.message || e.toString();
+    }
+
+    return result;
+})(request, response);
+]]></operation_script>
+        <operation_uri>/api/x_rptp_detrak/deploy_update_set</operation_uri>
+        <produces>application/json,application/xml,text/xml</produces>
+        <produces_customized>false</produces_customized>
+        <relative_path>/</relative_path>
+        <request_example/>
+        <requires_acl_authorization>true</requires_acl_authorization>
+        <requires_authentication>true</requires_authentication>
+        <requires_snc_internal_role>true</requires_snc_internal_role>
+        <short_description/>
+        <sys_class_name>sys_ws_operation</sys_class_name>
+        <sys_created_by>prasad.n</sys_created_by>
+        <sys_created_on>2025-11-10 07:24:45</sys_created_on>
+        <sys_id>a20179fe2b05f210c692feb2f291bfd4</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name>Deploy</sys_name>
+        <sys_package display_value="DeTrak" source="x_rptp_detrak">9be990512b89f610c692feb2f291bf19</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="DeTrak">9be990512b89f610c692feb2f291bf19</sys_scope>
+        <sys_update_name>sys_ws_operation_a20179fe2b05f210c692feb2f291bfd4</sys_update_name>
+        <sys_updated_by>prasad.n</sys_updated_by>
+        <sys_updated_on>2025-11-10 07:25:01</sys_updated_on>
+        <web_service_definition display_value="Deploy Update Set">a9e0f1fe2b05f210c692feb2f291bf2c</web_service_definition>
+        <web_service_version/>
+    </sys_ws_operation>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="DeTrak">9be990512b89f610c692feb2f291bf19</application>
+        <file_path/>
+        <instance_id>d634b9cd1ba13d9c52a243f4bd4bcb01</instance_id>
+        <instance_name>rptdev02</instance_name>
+        <name>sys_ws_operation_a20179fe2b05f210c692feb2f291bfd4</name>
+        <payload>&lt;?xml version="1.0" encoding="UTF-8"?&gt;&lt;record_update table="sys_ws_operation"&gt;&lt;sys_ws_operation action="INSERT_OR_UPDATE"&gt;&lt;active&gt;true&lt;/active&gt;&lt;consumes&gt;application/json,application/xml,text/xml&lt;/consumes&gt;&lt;consumes_customized&gt;false&lt;/consumes_customized&gt;&lt;default_operation_uri/&gt;&lt;enforce_acl&gt;cf9d01d3e73003009d6247e603f6a990&lt;/enforce_acl&gt;&lt;http_method&gt;POST&lt;/http_method&gt;&lt;name&gt;Deploy&lt;/name&gt;&lt;operation_script&gt;&lt;![CDATA[(function process(/*RESTAPIRequest*/ request, /*RESTAPIResponse*/ response) {
+    var result = {
+        status: '',
+        message: '',
+        collisions: [],
+        skipped: [],
+        committed: false,
+        imported_count: 0
+    };
+
+    try {
+        if (!request.body || !request.body.data) {
+            result.status = 'error';
+            result.message = 'Empty or invalid request body.';
+            return result;
+        }
+
+        var body = request.body.data;
+        var xmlData = body.xmlData;
+        var sourceUpdateSetId = body.updateSetSysId || '';
+
+        if (!xmlData) {
+            result.status = 'error';
+            result.message = 'Missing XML data (xmlData is required).';
+            return result;
+        }
+
+        // ]]&gt;🔹&lt;![CDATA[ Step 1: Enforce 10 import limit
+        var ga = new GlideAggregate('sys_update_set');
+        ga.addAggregate('COUNT');
+        ga.addQuery('state', '!=', 'Committed');
+        ga.query();
+        if (ga.next()) {
+            result.imported_count = parseInt(ga.getAggregate('COUNT'), 10) || 0;
+        }
+
+        if (result.imported_count &gt;= 10) {
+            result.status = 'limit_reached';
+            result.message = 'Import limit (10) reached. Commit or clear existing imported update sets before importing more.';
+            return result;
+        }
+
+        // ]]&gt;🔹&lt;![CDATA[ Step 2: Import the XML
+        var importer = new GlideImportSetXML();
+        importer.importFromXML(xmlData);
+
+        // ]]&gt;🔹&lt;![CDATA[ Step 3: Identify the newly imported update set
+        var us = new GlideRecord('sys_update_set');
+        us.orderByDesc('sys_created_on');
+        us.setLimit(1);
+        us.query();
+
+        if (!us.next()) {
+            result.status = 'error';
+            result.message = 'No update set found after import.';
+            return result;
+        }
+
+        result.update_set = String(us.name);
+        result.sys_id = String(us.sys_id);
+        result.source_update_set_id = sourceUpdateSetId;
+
+        // ]]&gt;🔹&lt;![CDATA[ Step 4: Preview
+        var previewer = new GlideUpdateSetPreviewer();
+        previewer.preview(us.sys_id);
+
+        // ]]&gt;🔹&lt;![CDATA[ Step 5: Check collisions/skipped
+        var pp = new GlideRecord('sys_update_preview_problem');
+        pp.addQuery('update_set', us.sys_id);
+        pp.query();
+
+        while (pp.next()) {
+            var type = String(pp.problem_type);
+            var desc = String(pp.description || pp.name || '');
+            if (type == 'Collision')
+                result.collisions.push(desc);
+            else
+                result.skipped.push(type + ': ' + desc);
+        }
+
+        // ]]&gt;🔹&lt;![CDATA[ Step 6: Commit only if clean
+        if (result.collisions.length === 0 &amp;&amp; result.skipped.length === 0) {
+            var worker = new GlideUpdateSetCommitWorker();
+            worker.setUpdateSet(us.sys_id);
+            worker.start();
+
+            result.status = 'success';
+            result.message = 'Update Set committed successfully (no collisions/skipped).';
+            result.committed = true;
+        } else {
+            result.status = 'collision_detected';
+            result.message = 'Collisions or skipped records found — not committed.';
+        }
+
+    } catch (e) {
+        result.status = 'error';
+        result.message = e.message || e.toString();
+    }
+
+    return result;
+})(request, response);
+]]&gt;&lt;/operation_script&gt;&lt;operation_uri&gt;/api/x_rptp_detrak/deploy_update_set&lt;/operation_uri&gt;&lt;produces&gt;application/json,application/xml,text/xml&lt;/produces&gt;&lt;produces_customized&gt;false&lt;/produces_customized&gt;&lt;relative_path&gt;/&lt;/relative_path&gt;&lt;request_example/&gt;&lt;requires_acl_authorization&gt;true&lt;/requires_acl_authorization&gt;&lt;requires_authentication&gt;true&lt;/requires_authentication&gt;&lt;requires_snc_internal_role&gt;true&lt;/requires_snc_internal_role&gt;&lt;short_description/&gt;&lt;sys_class_name&gt;sys_ws_operation&lt;/sys_class_name&gt;&lt;sys_created_by&gt;prasad.n&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2025-11-10 07:24:45&lt;/sys_created_on&gt;&lt;sys_id&gt;a20179fe2b05f210c692feb2f291bfd4&lt;/sys_id&gt;&lt;sys_mod_count&gt;1&lt;/sys_mod_count&gt;&lt;sys_name&gt;Deploy&lt;/sys_name&gt;&lt;sys_package display_value="DeTrak" source="x_rptp_detrak"&gt;9be990512b89f610c692feb2f291bf19&lt;/sys_package&gt;&lt;sys_policy/&gt;&lt;sys_scope display_value="DeTrak"&gt;9be990512b89f610c692feb2f291bf19&lt;/sys_scope&gt;&lt;sys_update_name&gt;sys_ws_operation_a20179fe2b05f210c692feb2f291bfd4&lt;/sys_update_name&gt;&lt;sys_updated_by&gt;prasad.n&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2025-11-10 07:25:01&lt;/sys_updated_on&gt;&lt;web_service_definition display_value="Deploy Update Set"&gt;a9e0f1fe2b05f210c692feb2f291bf2c&lt;/web_service_definition&gt;&lt;web_service_version/&gt;&lt;/sys_ws_operation&gt;&lt;/record_update&gt;</payload>
+        <payload_hash>-479092733</payload_hash>
+        <record_name>Deploy</record_name>
+        <reverted_from/>
+        <source>1be990512b89f610c692feb2f291bf1c</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>prasad.n</sys_created_by>
+        <sys_created_on>2025-11-10 07:25:01</sys_created_on>
+        <sys_id>3be135b22b45f210c692feb2f291bf7e</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>19a6ca765490000001</sys_recorded_at>
+        <sys_updated_by>prasad.n</sys_updated_by>
+        <sys_updated_on>2025-11-10 07:25:01</sys_updated_on>
+        <type>Scripted REST Resource</type>
+        <update_guid>7fe135b26845f210ad372f882937f67d</update_guid>
+        <update_guid_history>7fe135b26845f210ad372f882937f67d:-479092733,c0e179329b45f210fc24d1bad5f858fd:654789658</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete/>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>prasad.n</sys_created_by>
+        <sys_created_on>2025-11-10 07:27:37</sys_created_on>
+        <sys_db_object display_value="" name="sys_ws_operation">sys_ws_operation</sys_db_object>
+        <sys_id>b4a9bfe4cdfd49b080dcf69f13755910</sys_id>
+        <sys_metadata>a20179fe2b05f210c692feb2f291bfd4</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Deploy</sys_name>
+        <sys_package display_value="DeTrak" source="x_rptp_detrak">9be990512b89f610c692feb2f291bf19</sys_package>
+        <sys_parent/>
+        <sys_policy/>
+        <sys_scope display_value="DeTrak">9be990512b89f610c692feb2f291bf19</sys_scope>
+        <sys_scope_delete display_value="">0587343aa4c94b0b80d0f303e9450009</sys_scope_delete>
+        <sys_update_name>sys_ws_operation_a20179fe2b05f210c692feb2f291bfd4</sys_update_name>
+        <sys_update_version display_value="sys_ws_operation_a20179fe2b05f210c692feb2f291bfd4">3be135b22b45f210c692feb2f291bf7e</sys_update_version>
+        <sys_updated_by>prasad.n</sys_updated_by>
+        <sys_updated_on>2025-11-10 07:27:37</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

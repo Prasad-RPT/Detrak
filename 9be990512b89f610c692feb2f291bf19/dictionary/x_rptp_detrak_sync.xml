@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element db_object_id="8d8a98912b89f610c692feb2f291bfb9" label="Sync" max_length="40" name="x_rptp_detrak_sync" type="collection">
+        <element attributes="edge_encryption_enabled=true" label="Application" max_length="100" name="application" type="string"/>
+        <element label="Cloud Sync" max_length="40" name="cloud_sync" type="boolean"/>
+        <element attributes="edge_encryption_enabled=true" default="javascript:global.getNextObjNumberPadded();" label="Number" max_length="40" name="number" type="string"/>
+        <element default="javascript:current.getTableName();" dynamic_default_value="7e31e41947233d5055784a02516d4316" label="Class" max_length="80" name="sys_class_name" type="sys_class_name" use_dynamic_default="true"/>
+        <element attributes="edge_encryption_enabled=true" label="Update Sets" max_length="4000" name="update_sets" type="string"/>
+        <index name="index">
+            <element name="sys_class_name"/>
+        </index>
+    </element>
+</database>

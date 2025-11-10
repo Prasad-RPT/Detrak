@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_sg_item_parameter">
+    <sys_sg_item_parameter action="INSERT_OR_UPDATE">
+        <default_value/>
+        <name>Sync number</name>
+        <parent>abaa10d12b89f610c692feb2f291bfca</parent>
+        <parent_table>sys_sg_write_back_action_item</parent_table>
+        <sys_class_name>sys_sg_item_parameter</sys_class_name>
+        <sys_created_by>prasad.n</sys_created_by>
+        <sys_created_on>2025-11-05 09:12:54</sys_created_on>
+        <sys_id>fbaa10d12b89f610c692feb2f291bfcc</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Sync number</sys_name>
+        <sys_package display_value="DeTrak" source="x_rptp_detrak">9be990512b89f610c692feb2f291bf19</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="DeTrak">9be990512b89f610c692feb2f291bf19</sys_scope>
+        <sys_update_name>sys_sg_item_parameter_fbaa10d12b89f610c692feb2f291bfcc</sys_update_name>
+        <sys_updated_by>prasad.n</sys_updated_by>
+        <sys_updated_on>2025-11-05 09:12:54</sys_updated_on>
+        <type>string</type>
+    </sys_sg_item_parameter>
+</record_update>

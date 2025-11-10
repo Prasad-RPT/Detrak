@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_documentation element="" label="Sync" language="en" table="x_rptp_detrak_sync">
+        <sys_documentation action="INSERT_OR_UPDATE">
+            <element/>
+            <help/>
+            <hint/>
+            <label>Sync</label>
+            <language>en</language>
+            <name>x_rptp_detrak_sync</name>
+            <plural>Syncs</plural>
+            <sys_class_name>sys_documentation</sys_class_name>
+            <sys_created_by>prasad.n</sys_created_by>
+            <sys_created_on>2025-11-05 09:12:11</sys_created_on>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_name>Sync</sys_name>
+            <sys_package display_value="DeTrak" source="x_rptp_detrak">9be990512b89f610c692feb2f291bf19</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="DeTrak">9be990512b89f610c692feb2f291bf19</sys_scope>
+            <sys_update_name>sys_documentation_x_rptp_detrak_sync__en</sys_update_name>
+            <sys_updated_by>prasad.n</sys_updated_by>
+            <sys_updated_on>2025-11-05 09:12:11</sys_updated_on>
+            <url/>
+            <url_target/>
+        </sys_documentation>
+    </sys_documentation>
+</record_update>
