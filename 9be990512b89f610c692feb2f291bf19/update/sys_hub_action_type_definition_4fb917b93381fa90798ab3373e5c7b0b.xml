@@ -16,7 +16,7 @@
         <flow_priority/>
         <ih_action>false</ih_action>
         <internal_name>fetch_records_from_url_query</internal_name>
-        <label_cache>[{"name":"{{action.input_url}}","label":"action➛input_url","type":"action","ref":"","reference_display":"","base_type":"string","parent_table_name":"","column_name":"","choices":null,"attributes":{}},{"name":"{{step[5c1209ed-95d9-46ea-833e-ade8c94b1fad].records}}","label":"step➛Script step➛records","type":"step","ref":"","reference_display":"","base_type":"string","parent_table_name":"","column_name":"","choices":null,"attributes":{"uiTypeLabel":"String","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper","uiType":"string","uiUniqueId":"049404ce-f689-4db5-93b9-3c0efc9074b2"}}]</label_cache>
+        <label_cache>[{"name":"{{action.input_url}}","label":"action➛input_url","type":"action","ref":"","reference_display":"","base_type":"string","parent_table_name":"","column_name":"","choices":null,"attributes":{}},{"name":"{{action.conditions}}","label":"action➛conditions","type":"action","ref":"","reference_display":"","base_type":"conditions","parent_table_name":"","column_name":"","choices":null,"attributes":{"uiTypeLabel":"Conditions","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper","uiType":"conditions","uiUniqueId":"e9b8c9f0-ca87-485b-ae02-cc22e30b474d"}},{"name":"{{action.variable}}","label":"action➛variable","type":"action","ref":"","reference_display":"","base_type":"array.string","parent_table_name":"","column_name":"","choices":null,"attributes":{}},{"name":"{{step[5c1209ed-95d9-46ea-833e-ade8c94b1fad].tablename}}","label":"step➛Script step➛tablename","type":"step","ref":"","reference_display":"","base_type":"string","parent_table_name":"","column_name":"","choices":null,"attributes":{"uiTypeLabel":"String","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper","uiType":"string","uiUniqueId":"8c02949d-deb1-4fc4-bb8e-51aed75f8384"}},{"name":"{{step[33f4f4d7-6fcb-4949-877b-d775d4c7694f].key}}","label":"step➛Look Up ➛key","type":"step","ref":"","reference_display":"","base_type":"string","parent_table_name":"","column_name":"","choices":null,"attributes":{"uiTypeLabel":"String","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper","uiType":"string","uiUniqueId":"57568b69-655c-4878-aeb8-4b256b0db9fe"}},{"name":"{{step[5c1209ed-95d9-46ea-833e-ade8c94b1fad].sysid}}","label":"step➛Script step➛sysid","type":"step","ref":"","reference_display":"","base_type":"array.string","parent_table_name":"","column_name":"","choices":null,"attributes":{"uiTypeLabel":"Array.String","co_type_name":"FDb801ae40ff51be1043a2c61cf1ba597d","child_label":"sysid_child0","child_type_label":"String","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper","uiType":"array.string","child_type":"string","child_name":"sysid_child0","child_uiUniqueId":"fe66e8a1-60b0-4748-9820-49dba09763b7","uiUniqueId":"e1f25abb-b38c-4ebd-8de1-962bb17fbd92"}}]</label_cache>
         <master_snapshot>8c2a1bbd3381fa90798ab3373e5c7b6a</master_snapshot>
         <master_snapshot_digest/>
         <name>Fetch Records from URL Query</name>
@@ -31,7 +31,7 @@
         <sys_domain>global</sys_domain>
         <sys_domain_path>/</sys_domain_path>
         <sys_id>4fb917b93381fa90798ab3373e5c7b0b</sys_id>
-        <sys_mod_count>12</sys_mod_count>
+        <sys_mod_count>49</sys_mod_count>
         <sys_name>Fetch Records from URL Query</sys_name>
         <sys_overrides/>
         <sys_package display_value="DeTrak" source="x_rptp_detrak">9be990512b89f610c692feb2f291bf19</sys_package>
@@ -39,7 +39,7 @@
         <sys_scope display_value="DeTrak">9be990512b89f610c692feb2f291bf19</sys_scope>
         <sys_update_name>sys_hub_action_type_definition_4fb917b93381fa90798ab3373e5c7b0b</sys_update_name>
         <sys_updated_by>prasad.n</sys_updated_by>
-        <sys_updated_on>2025-11-07 12:28:29</sys_updated_on>
+        <sys_updated_on>2025-11-14 11:55:12</sys_updated_on>
         <system_level>false</system_level>
         <type/>
     </sys_hub_action_type_definition>
@@ -67,24 +67,48 @@
         <sys_created_by>prasad.n</sys_created_by>
         <sys_created_on>2025-11-07 12:26:18</sys_created_on>
         <sys_id>cc2a1bbd3381fa90798ab3373e5c7b38</sys_id>
-        <sys_mod_count>0</sys_mod_count>
+        <sys_mod_count>3</sys_mod_count>
         <sys_updated_by>prasad.n</sys_updated_by>
-        <sys_updated_on>2025-11-07 12:26:18</sys_updated_on>
-        <value>{"version":"1.0","serializationFormat":"JSON","complexObjectSchema":{"FlowDesigner:FDACTIONSTATUS":{"code":"Integer","code.$field_facets":{"SimpleMapFacet":"{\"uiTypeLabel\":\"Integer\",\"read_only\":\"false\",\"hint\":\"\",\"uiType\":\"integer\",\"default_value\":\"\",\"label\":\"Code\",\"action_error_output\":\"true\",\"mandatory\":\"false\",\"order\":\"1\",\"max_length\":\"40\"}"},"message":"String","message.$field_facets":{"SimpleMapFacet":"{\"uiTypeLabel\":\"String\",\"read_only\":\"false\",\"hint\":\"\",\"uiType\":\"string\",\"default_value\":\"\",\"label\":\"Message\",\"action_error_output\":\"true\",\"mandatory\":\"false\",\"order\":\"2\",\"max_length\":\"4000\"}"}},"FlowDesigner:FDACTIONSTATUS.$type_facets":{"SimpleMapFacet":"{\"sourceId\":\"\",\"default_value\":\"\",\"label\":\"Action Status\",\"action_error_output\":\"true\",\"mandatory\":\"false\",\"uiUniqueId\":\"a45d4613-7a55-444e-b057-866dfbfb2ad7\",\"uiTypeLabel\":\"Object\",\"co_type_name\":\"FDACTIONSTATUS\",\"element_mapping_provider\":\"com.glide.flow_design.action.data.FlowDesignVariableMapper\",\"read_only\":\"false\",\"sourceUiUniqueId\":\"\",\"sourceType\":\"\",\"hint\":\"\",\"uiType\":\"object\",\"order\":\"3\",\"max_length\":\"65000\"}"}},"complexObject":{"code":{"$cv":{"$c":"java.lang.String","$v":""}},"message":{"$cv":{"$c":"java.lang.String","$v":""}}}}</value>
+        <sys_updated_on>2025-11-14 11:19:35</sys_updated_on>
+        <value>{"version":"1.0","complexObjectSchema":{"FlowDesigner:FDACTIONSTATUS":{"code":"Integer","code.$field_facets":{"SimpleMapFacet":"{\"uiTypeLabel\":\"Integer\",\"read_only\":\"false\",\"hint\":\"\",\"uiType\":\"integer\",\"mapped\":\"{}\",\"default_value\":\"\",\"label\":\"Code\",\"action_error_output\":\"true\",\"mandatory\":\"false\",\"order\":\"1\",\"max_length\":\"40\"}"},"message":"String","message.$field_facets":{"SimpleMapFacet":"{\"uiTypeLabel\":\"String\",\"read_only\":\"false\",\"hint\":\"\",\"uiType\":\"string\",\"mapped\":\"{}\",\"default_value\":\"\",\"label\":\"Message\",\"action_error_output\":\"true\",\"mandatory\":\"false\",\"order\":\"2\",\"max_length\":\"4000\"}"}},"FlowDesigner:FDACTIONSTATUS.$type_facets":{"SimpleMapFacet":"{\"sourceId\":\"\",\"default_value\":\"\",\"label\":\"Action Status\",\"action_error_output\":\"true\",\"mandatory\":\"false\",\"uiUniqueId\":\"a45d4613-7a55-444e-b057-866dfbfb2ad7\",\"uiTypeLabel\":\"Object\",\"co_type_name\":\"FDACTIONSTATUS\",\"element_mapping_provider\":\"com.glide.flow_design.action.data.FlowDesignVariableMapper\",\"read_only\":\"false\",\"sourceUiUniqueId\":\"\",\"sourceType\":\"\",\"hint\":\"\",\"uiType\":\"object\",\"order\":\"3\",\"max_length\":\"65000\"}"}},"complexObject":{"code":{"$cv":{"$c":"java.lang.String","$v":""}},"message":{"$cv":{"$c":"java.lang.String","$v":""}}},"serializationFormat":"JSON"}</value>
         <variable display_value="Action Status">842a1bbd3381fa90798ab3373e5c7b1c</variable>
     </sys_variable_value>
     <sys_element_mapping action="delete_multiple" query="id=4fb917b93381fa90798ab3373e5c7b0b"/>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>key</field>
+        <id>4fb917b93381fa90798ab3373e5c7b0b</id>
+        <sys_created_by>prasad.n</sys_created_by>
+        <sys_created_on>2025-11-14 11:55:08</sys_created_on>
+        <sys_id>b3161f083359be10798ab3373e5c7b5e</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>prasad.n</sys_updated_by>
+        <sys_updated_on>2025-11-14 11:55:08</sys_updated_on>
+        <table>var__m_sys_hub_action_output_4fb917b93381fa90798ab3373e5c7b0b</table>
+        <value>{{step[33f4f4d7-6fcb-4949-877b-d775d4c7694f].key}}</value>
+    </sys_element_mapping>
     <sys_element_mapping action="INSERT_OR_UPDATE">
         <field>records</field>
         <id>4fb917b93381fa90798ab3373e5c7b0b</id>
         <sys_created_by>prasad.n</sys_created_by>
         <sys_created_on>2025-11-07 12:26:36</sys_created_on>
         <sys_id>d43a5fbd3381fa90798ab3373e5c7b09</sys_id>
+        <sys_mod_count>2</sys_mod_count>
+        <sys_updated_by>prasad.n</sys_updated_by>
+        <sys_updated_on>2025-11-14 11:54:49</sys_updated_on>
+        <table>var__m_sys_hub_action_output_4fb917b93381fa90798ab3373e5c7b0b</table>
+        <value>{{step[5c1209ed-95d9-46ea-833e-ade8c94b1fad].sysid}}</value>
+    </sys_element_mapping>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>tablename</field>
+        <id>4fb917b93381fa90798ab3373e5c7b0b</id>
+        <sys_created_by>prasad.n</sys_created_by>
+        <sys_created_on>2025-11-14 11:55:08</sys_created_on>
+        <sys_id>fb161f083359be10798ab3373e5c7b5d</sys_id>
         <sys_mod_count>0</sys_mod_count>
         <sys_updated_by>prasad.n</sys_updated_by>
-        <sys_updated_on>2025-11-07 12:26:36</sys_updated_on>
+        <sys_updated_on>2025-11-14 11:55:08</sys_updated_on>
         <table>var__m_sys_hub_action_output_4fb917b93381fa90798ab3373e5c7b0b</table>
-        <value>{{step[5c1209ed-95d9-46ea-833e-ade8c94b1fad].records}}</value>
+        <value>{{step[5c1209ed-95d9-46ea-833e-ade8c94b1fad].tablename}}</value>
     </sys_element_mapping>
     <sys_element_mapping action="INSERT_OR_UPDATE">
         <field>__action_status__</field>
@@ -110,7 +134,328 @@
         <table>var__m_sys_hub_action_output_4fb917b93381fa90798ab3373e5c7b0b</table>
         <value/>
     </sys_element_mapping>
-    <sys_hub_step_instance action="delete_multiple" query="action=4fb917b93381fa90798ab3373e5c7b0b^sys_idNOT IN331a1bbd3381fa90798ab3373e5c7b07"/>
+    <sys_hub_step_instance action="delete_multiple" query="action=4fb917b93381fa90798ab3373e5c7b0b^sys_idNOT IN04b6c30c3395be10798ab3373e5c7b78,331a1bbd3381fa90798ab3373e5c7b07,3bf90b4433d5be10798ab3373e5c7bcf"/>
+    <sys_hub_step_instance action="INSERT_OR_UPDATE">
+        <action display_value="Fetch Records from URL Query">4fb917b93381fa90798ab3373e5c7b0b</action>
+        <cid>33f4f4d7-6fcb-4949-877b-d775d4c7694f</cid>
+        <error_handling_type>1</error_handling_type>
+        <extended_inputs/>
+        <extended_inputs/>
+        <extended_outputs/>
+        <icon/>
+        <inputs/>
+        <label>Look Up </label>
+        <order>2</order>
+        <outputs/>
+        <section/>
+        <step_type display_value="Script">106afb6647032200b4fad7527c9a71e7</step_type>
+        <sys_created_by>prasad.n</sys_created_by>
+        <sys_created_on>2025-11-14 10:47:42</sys_created_on>
+        <sys_id>04b6c30c3395be10798ab3373e5c7b78</sys_id>
+        <sys_mod_count>4</sys_mod_count>
+        <sys_scope display_value="DeTrak">9be990512b89f610c692feb2f291bf19</sys_scope>
+        <sys_updated_by>prasad.n</sys_updated_by>
+        <sys_updated_on>2025-11-14 11:46:29</sys_updated_on>
+    </sys_hub_step_instance>
+    <sys_variable_value action="delete_multiple" query="document_key=04b6c30c3395be10798ab3373e5c7b78"/>
+    <sys_variable_value action="INSERT_OR_UPDATE">
+        <document>sys_hub_step_instance</document>
+        <document_key>04b6c30c3395be10798ab3373e5c7b78</document_key>
+        <order>400</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>prasad.n</sys_created_by>
+        <sys_created_on>2025-11-14 10:47:42</sys_created_on>
+        <sys_id>c0b6c30c3395be10798ab3373e5c7b96</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>prasad.n</sys_updated_by>
+        <sys_updated_on>2025-11-14 10:47:42</sys_updated_on>
+        <value>35aa573fd7802200bdbaee5b5e610375</value>
+        <variable display_value="MID Application">f5e56d79b3101300176b051a16a8dce4</variable>
+    </sys_variable_value>
+    <sys_variable_value action="INSERT_OR_UPDATE">
+        <document>sys_hub_step_instance</document>
+        <document_key>04b6c30c3395be10798ab3373e5c7b78</document_key>
+        <order>600</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>prasad.n</sys_created_by>
+        <sys_created_on>2025-11-14 10:47:42</sys_created_on>
+        <sys_id>c8b6c30c3395be10798ab3373e5c7b96</sys_id>
+        <sys_mod_count>3</sys_mod_count>
+        <sys_updated_by>prasad.n</sys_updated_by>
+        <sys_updated_on>2025-11-14 11:46:29</sys_updated_on>
+        <value>(function execute(inputs, outputs) {&#13;
+    try {&#13;
+        var tableName = inputs.tablename;&#13;
+        if (!tableName) {&#13;
+            outputs.key = JSON.stringify({ error: "Missing table name" });&#13;
+            return;&#13;
+        }&#13;
+&#13;
+        var gr = new GlideRecord("x_rptp_detrak_key_validation");&#13;
+        gr.addQuery("table.name", tableName);&#13;
+        gr.query();&#13;
+&#13;
+        if (gr.next()) {&#13;
+&#13;
+            var fieldLabel = gr.key.getDisplayValue();  // You said this returns "sync"&#13;
+&#13;
+            // Fetch column_name from sys_dictionary by LABEL + TABLE&#13;
+            var dict = new GlideRecord('sys_dictionary');&#13;
+            dict.addQuery('name', tableName);          // table&#13;
+            dict.addQuery('column_label', fieldLabel); // label&#13;
+            dict.query();&#13;
+&#13;
+            if (dict.next()) {&#13;
+                outputs.key = dict.element.toString();  // &lt;--- REAL column name&#13;
+            } else {&#13;
+                outputs.key = "";&#13;
+            }&#13;
+&#13;
+        } else {&#13;
+            outputs.key = "";&#13;
+        }&#13;
+&#13;
+    } catch (e) {&#13;
+        outputs.key = JSON.stringify({ error: e.message });&#13;
+    }&#13;
+})(inputs, outputs);&#13;
+</value>
+        <variable display_value="Script">71aa7f6647032200b4fad7527c9a719b</variable>
+    </sys_variable_value>
+    <sys_element_mapping action="delete_multiple" query="id=04b6c30c3395be10798ab3373e5c7b78"/>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>application</field>
+        <id>04b6c30c3395be10798ab3373e5c7b78</id>
+        <sys_created_by>prasad.n</sys_created_by>
+        <sys_created_on>2025-11-14 10:47:42</sys_created_on>
+        <sys_id>88b6c30c3395be10798ab3373e5c7b95</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>prasad.n</sys_updated_by>
+        <sys_updated_on>2025-11-14 10:47:42</sys_updated_on>
+        <table>var__m_sys_flow_step_definition_input_106afb6647032200b4fad7527c9a71e7</table>
+        <value/>
+    </sys_element_mapping>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>script</field>
+        <id>04b6c30c3395be10798ab3373e5c7b78</id>
+        <sys_created_by>prasad.n</sys_created_by>
+        <sys_created_on>2025-11-14 10:47:42</sys_created_on>
+        <sys_id>40b6c30c3395be10798ab3373e5c7b96</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>prasad.n</sys_updated_by>
+        <sys_updated_on>2025-11-14 10:47:42</sys_updated_on>
+        <table>var__m_sys_flow_step_definition_input_106afb6647032200b4fad7527c9a71e7</table>
+        <value/>
+    </sys_element_mapping>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>tablename</field>
+        <id>04b6c30c3395be10798ab3373e5c7b78</id>
+        <sys_created_by>prasad.n</sys_created_by>
+        <sys_created_on>2025-11-14 10:47:42</sys_created_on>
+        <sys_id>08b6c30c3395be10798ab3373e5c7b97</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>prasad.n</sys_updated_by>
+        <sys_updated_on>2025-11-14 10:47:42</sys_updated_on>
+        <table>var__m_sys_hub_step_ext_input_04b6c30c3395be10798ab3373e5c7b78</table>
+        <value>{{step[5c1209ed-95d9-46ea-833e-ade8c94b1fad].tablename}}</value>
+    </sys_element_mapping>
+    <sys_element_mapping action="delete_multiple" query="table=var__m_sys_hub_step_ext_output_04b6c30c3395be10798ab3373e5c7b78^id=04b6c30c3395be10798ab3373e5c7b78"/>
+    <sys_element_mapping action="delete_multiple" query="table=var__m_sys_flow_step_definition_input_106afb6647032200b4fad7527c9a71e7^id=04b6c30c3395be10798ab3373e5c7b78"/>
+    <sys_translated_text action="delete_multiple" query="documentkey=04b6c30c3395be10798ab3373e5c7b78"/>
+    <sys_hub_step_ext_input action="delete_multiple" query="model=04b6c30c3395be10798ab3373e5c7b78^sys_idNOT INc8b6c30c3395be10798ab3373e5c7b7b"/>
+    <sys_hub_step_ext_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=string,uiTypeLabel=String</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>tablename</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="String">string</internal_type>
+        <label/>
+        <mandatory>true</mandatory>
+        <max_length>8000</max_length>
+        <model display_value="Look Up ">04b6c30c3395be10798ab3373e5c7b78</model>
+        <model_id>04b6c30c3395be10798ab3373e5c7b78</model_id>
+        <model_table>sys_hub_step_instance</model_table>
+        <name>var__m_sys_hub_step_ext_input_04b6c30c3395be10798ab3373e5c7b78</name>
+        <next_element/>
+        <order>0</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_step_ext_input</sys_class_name>
+        <sys_created_by>prasad.n</sys_created_by>
+        <sys_created_on>2025-11-14 10:47:42</sys_created_on>
+        <sys_id>c8b6c30c3395be10798ab3373e5c7b7b</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="DeTrak">9be990512b89f610c692feb2f291bf19</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>prasad.n</sys_updated_by>
+        <sys_updated_on>2025-11-14 10:47:42</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <u_payload/>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_step_ext_input>
+    <sys_hub_step_ext_output action="delete_multiple" query="model=04b6c30c3395be10798ab3373e5c7b78^sys_idNOT INfae707cc3395be10798ab3373e5c7b46"/>
+    <sys_hub_step_ext_output action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=string,uiTypeLabel=String,uiUniqueId=57568b69-655c-4878-aeb8-4b256b0db9fe</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>key</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="String">string</internal_type>
+        <label>key</label>
+        <mandatory>false</mandatory>
+        <max_length>8000</max_length>
+        <model display_value="Look Up ">04b6c30c3395be10798ab3373e5c7b78</model>
+        <model_id>04b6c30c3395be10798ab3373e5c7b78</model_id>
+        <model_table>sys_hub_step_instance</model_table>
+        <name>var__m_sys_hub_step_ext_output_04b6c30c3395be10798ab3373e5c7b78</name>
+        <next_element/>
+        <order>1</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_step_ext_output</sys_class_name>
+        <sys_created_by>prasad.n</sys_created_by>
+        <sys_created_on>2025-11-14 10:53:05</sys_created_on>
+        <sys_id>fae707cc3395be10798ab3373e5c7b46</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="DeTrak">9be990512b89f610c692feb2f291bf19</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>prasad.n</sys_updated_by>
+        <sys_updated_on>2025-11-14 10:53:05</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <u_payload/>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_step_ext_output>
+    <sys_hub_input_scripts action="delete_multiple" query="instance=04b6c30c3395be10798ab3373e5c7b78"/>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>key</element>
+        <help/>
+        <hint/>
+        <label>key</label>
+        <language>en</language>
+        <name>var__m_sys_hub_step_ext_output_04b6c30c3395be10798ab3373e5c7b78</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>prasad.n</sys_created_by>
+        <sys_created_on>2025-11-14 10:53:05</sys_created_on>
+        <sys_id>b2e707cc3395be10798ab3373e5c7b57</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="DeTrak" source="x_rptp_detrak">9be990512b89f610c692feb2f291bf19</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="DeTrak">9be990512b89f610c692feb2f291bf19</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>prasad.n</sys_updated_by>
+        <sys_updated_on>2025-11-14 10:53:05</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
     <sys_hub_step_instance action="INSERT_OR_UPDATE">
         <action display_value="Fetch Records from URL Query">4fb917b93381fa90798ab3373e5c7b0b</action>
         <cid>5c1209ed-95d9-46ea-833e-ade8c94b1fad</cid>
@@ -128,10 +473,10 @@
         <sys_created_by>prasad.n</sys_created_by>
         <sys_created_on>2025-11-07 12:26:17</sys_created_on>
         <sys_id>331a1bbd3381fa90798ab3373e5c7b07</sys_id>
-        <sys_mod_count>2</sys_mod_count>
+        <sys_mod_count>9</sys_mod_count>
         <sys_scope display_value="DeTrak">9be990512b89f610c692feb2f291bf19</sys_scope>
         <sys_updated_by>prasad.n</sys_updated_by>
-        <sys_updated_on>2025-11-07 12:28:28</sys_updated_on>
+        <sys_updated_on>2025-11-14 10:33:16</sys_updated_on>
     </sys_hub_step_instance>
     <sys_variable_value action="delete_multiple" query="document_key=331a1bbd3381fa90798ab3373e5c7b07"/>
     <sys_variable_value action="INSERT_OR_UPDATE">
@@ -142,55 +487,61 @@
         <sys_created_by>prasad.n</sys_created_by>
         <sys_created_on>2025-11-07 12:26:18</sys_created_on>
         <sys_id>731a1bbd3381fa90798ab3373e5c7b19</sys_id>
-        <sys_mod_count>0</sys_mod_count>
+        <sys_mod_count>7</sys_mod_count>
         <sys_updated_by>prasad.n</sys_updated_by>
-        <sys_updated_on>2025-11-07 12:26:18</sys_updated_on>
+        <sys_updated_on>2025-11-14 10:33:16</sys_updated_on>
         <value>(function execute(inputs, outputs) {&#13;
     try {&#13;
         var inputUrl = inputs.input_url;&#13;
         if (!inputUrl) {&#13;
-            outputs.records = JSON.stringify({ error: "Missing URL input" });&#13;
+            outputs.tablename = "";&#13;
+            outputs.sysid = JSON.stringify({ error: "Missing URL input" });&#13;
             return;&#13;
         }&#13;
 &#13;
-        // Extract table name (between domain and .do)&#13;
-        var tableMatch = inputUrl.match(/\/([^\/]+)\.do/);&#13;
-        var tableName = tableMatch ? tableMatch[1] : "";&#13;
+        // STEP 1: decode twice (URL is double-encoded)&#13;
+        var decoded1 = decodeURIComponent(inputUrl);&#13;
+        var decoded2 = decodeURIComponent(decoded1);&#13;
 &#13;
-        // Extract encoded query (after sysparm_query= and before &amp; or end of string)&#13;
-        var queryMatch = inputUrl.match(/sysparm_query=([^&amp;]*)/);&#13;
-        var encodedQuery = queryMatch ? decodeURIComponent(queryMatch[1]) : "";&#13;
-&#13;
-        if (!tableName) {&#13;
-            outputs.records = JSON.stringify({ error: "Unable to extract table name from URL" });&#13;
+        // STEP 2: Extract table name from *.do&#13;
+        var tableMatch = decoded2.match(/\/([^\/\?]+)\.do/);&#13;
+        if (!tableMatch) {&#13;
+            outputs.tablename = "";&#13;
+            outputs.sysid = JSON.stringify({ error: "Cannot extract table from URL" });&#13;
             return;&#13;
         }&#13;
+&#13;
+        var rawName = tableMatch[1];&#13;
+        var tableName = rawName.replace("_list", "");&#13;
+        outputs.tablename = tableName;&#13;
+&#13;
+        // STEP 3: Try extracting sysparm_query&#13;
+        var queryMatch = decoded2.match(/sysparm_query=([^&amp;]*)/);&#13;
+        var encodedQuery = queryMatch ? queryMatch[1] : "";&#13;
 &#13;
         var gr = new GlideRecord(tableName);&#13;
-        if (encodedQuery)&#13;
-            gr.addEncodedQuery(encodedQuery);&#13;
-        gr.query();&#13;
 &#13;
-        var results = [];&#13;
-        while (gr.next()) {&#13;
-            var obj = {};&#13;
-            var elements = gr.getElements();&#13;
-            for (var i = 0; i &lt; elements.length; i++) {&#13;
-                var field = elements[i];&#13;
-                obj[field.getName()] = field.getDisplayValue();&#13;
-            }&#13;
-            results.push(obj);&#13;
+        // STEP 4: If query exists, apply it; else return ALL records&#13;
+        if (encodedQuery) {&#13;
+            gr.addEncodedQuery(encodedQuery);&#13;
+        } else {&#13;
+            // No query → return all records&#13;
+            gr.addQuery("sys_id", "!=", ""); &#13;
         }&#13;
 &#13;
-        outputs.records = JSON.stringify({&#13;
-            table: tableName,&#13;
-            query: encodedQuery,&#13;
-            count: results.length,&#13;
-            records: results&#13;
-        });&#13;
+        gr.query();&#13;
+&#13;
+        var sysIds = [];&#13;
+        while (gr.next()) {&#13;
+            sysIds.push(gr.getUniqueValue());&#13;
+        }&#13;
+&#13;
+        // STEP 5: Final output&#13;
+        outputs.sysid = JSON.stringify(sysIds);&#13;
 &#13;
     } catch (ex) {&#13;
-        outputs.records = JSON.stringify({ error: ex.message });&#13;
+        outputs.tablename = "";&#13;
+        outputs.sysid = JSON.stringify({ error: ex.message });&#13;
     }&#13;
 })(inputs, outputs);&#13;
 </value>
@@ -335,12 +686,12 @@
         <write_roles/>
         <xml_view>false</xml_view>
     </sys_hub_step_ext_input>
-    <sys_hub_step_ext_output action="delete_multiple" query="model=331a1bbd3381fa90798ab3373e5c7b07^sys_idNOT IN371a1bbd3381fa90798ab3373e5c7b0d"/>
+    <sys_hub_step_ext_output action="delete_multiple" query="model=331a1bbd3381fa90798ab3373e5c7b07^sys_idNOT INb001ae403351be10798ab3373e5c7b80,b001ae403351be10798ab3373e5c7b84"/>
     <sys_hub_step_ext_output action="INSERT_OR_UPDATE">
         <active>true</active>
         <array>false</array>
         <array_denormalized>false</array_denormalized>
-        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=string,uiTypeLabel=String,uiUniqueId=049404ce-f689-4db5-93b9-3c0efc9074b2</attributes>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=string,uiTypeLabel=String,uiUniqueId=8c02949d-deb1-4fc4-bb8e-51aed75f8384</attributes>
         <audit>false</audit>
         <calculation><![CDATA[(function calculatedFieldValue(current) {
 
@@ -364,7 +715,7 @@
         <dynamic_creation_script/>
         <dynamic_default_value/>
         <dynamic_ref_qual/>
-        <element>records</element>
+        <element>tablename</element>
         <element_reference>false</element_reference>
         <foreign_database/>
         <formula/>
@@ -373,7 +724,7 @@
         <help/>
         <hint/>
         <internal_type display_value="String">string</internal_type>
-        <label>records</label>
+        <label>tablename</label>
         <mandatory>false</mandatory>
         <max_length>8000</max_length>
         <model display_value="Script step">331a1bbd3381fa90798ab3373e5c7b07</model>
@@ -397,16 +748,123 @@
         <staged>false</staged>
         <sys_class_name>sys_hub_step_ext_output</sys_class_name>
         <sys_created_by>prasad.n</sys_created_by>
-        <sys_created_on>2025-11-07 12:26:18</sys_created_on>
-        <sys_id>371a1bbd3381fa90798ab3373e5c7b0d</sys_id>
-        <sys_mod_count>0</sys_mod_count>
+        <sys_created_on>2025-11-14 08:03:06</sys_created_on>
+        <sys_id>b001ae403351be10798ab3373e5c7b80</sys_id>
+        <sys_mod_count>1</sys_mod_count>
         <sys_name/>
         <sys_package/>
         <sys_policy/>
         <sys_scope display_value="DeTrak">9be990512b89f610c692feb2f291bf19</sys_scope>
         <sys_update_name/>
         <sys_updated_by>prasad.n</sys_updated_by>
-        <sys_updated_on>2025-11-07 12:26:18</sys_updated_on>
+        <sys_updated_on>2025-11-14 08:07:05</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <u_payload/>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_step_ext_output>
+    <sys_complex_object action="INSERT_OR_UPDATE">
+        <label/>
+        <name>FDb801ae40ff51be1043a2c61cf1ba597d</name>
+        <namespace>FlowDesigner</namespace>
+        <scope_name>9be990512b89f610c692feb2f291bf19</scope_name>
+        <serialized_content>{"FlowDesigner:FDb801ae40ff51be1043a2c61cf1ba597d":{"$COCollectionField":["String"],"$COCollectionField.$field_facets":{"SimpleMapFacet":"{\"up-shift-collection-level\":\"true\"}"}},"FlowDesigner:FDb801ae40ff51be1043a2c61cf1ba597d.$type_facets":{"SimpleMapFacet":"{\"sourceId\":\"\",\"choiceOption\":\"\",\"default_value\":\"\",\"child_hint\":\"\",\"child_maxsize\":\"\",\"label\":\"sysid\",\"mandatory\":\"false\",\"child_name\":\"sysid_child0\",\"uiUniqueId\":\"e1f25abb-b38c-4ebd-8de1-962bb17fbd92\",\"uiTypeLabel\":\"Array.String\",\"co_type_name\":\"FDb801ae40ff51be1043a2c61cf1ba597d\",\"child_label\":\"sysid_child0\",\"child_type_label\":\"String\",\"element_mapping_provider\":\"com.glide.flow_design.action.data.FlowDesignVariableMapper\",\"read_only\":\"false\",\"sourceUiUniqueId\":\"\",\"sourceType\":\"\",\"hint\":\"\",\"uiType\":\"array.string\",\"child_defaultValue\":\"\",\"child_type\":\"string\",\"order\":\"2\",\"max_length\":\"65000\",\"child_uiUniqueId\":\"fe66e8a1-60b0-4748-9820-49dba09763b7\"}"}}</serialized_content>
+        <sys_class_name>sys_complex_object</sys_class_name>
+        <sys_created_by>prasad.n</sys_created_by>
+        <sys_created_on>2025-11-14 08:03:06</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>7c01ae403351be10798ab3373e5c7b7d</sys_id>
+        <sys_mod_count>24</sys_mod_count>
+        <sys_name/>
+        <sys_overrides/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="DeTrak">9be990512b89f610c692feb2f291bf19</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>prasad.n</sys_updated_by>
+        <sys_updated_on>2025-11-14 11:55:08</sys_updated_on>
+        <type>complex_object_collection</type>
+    </sys_complex_object>
+    <sys_hub_step_ext_output action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>child_label=sysid_child0,child_name=sysid_child0,child_type=string,child_type_label=String,child_uiUniqueId=fe66e8a1-60b0-4748-9820-49dba09763b7,co_type_name=FDb801ae40ff51be1043a2c61cf1ba597d,element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=array.string,uiTypeLabel=Array.String,uiUniqueId=e1f25abb-b38c-4ebd-8de1-962bb17fbd92</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>sysid</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="String">string</internal_type>
+        <label>sysid</label>
+        <mandatory>false</mandatory>
+        <max_length>65000</max_length>
+        <model display_value="Script step">331a1bbd3381fa90798ab3373e5c7b07</model>
+        <model_id>331a1bbd3381fa90798ab3373e5c7b07</model_id>
+        <model_table>sys_hub_step_instance</model_table>
+        <name>var__m_sys_hub_step_ext_output_331a1bbd3381fa90798ab3373e5c7b07</name>
+        <next_element/>
+        <order>2</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_step_ext_output</sys_class_name>
+        <sys_created_by>prasad.n</sys_created_by>
+        <sys_created_on>2025-11-14 08:03:06</sys_created_on>
+        <sys_id>b001ae403351be10798ab3373e5c7b84</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="DeTrak">9be990512b89f610c692feb2f291bf19</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>prasad.n</sys_updated_by>
+        <sys_updated_on>2025-11-14 08:07:05</sys_updated_on>
         <table_reference>false</table_reference>
         <text_index>false</text_index>
         <u_payload/>
@@ -422,17 +880,17 @@
     </sys_hub_step_ext_output>
     <sys_hub_input_scripts action="delete_multiple" query="instance=331a1bbd3381fa90798ab3373e5c7b07"/>
     <sys_documentation action="INSERT_OR_UPDATE">
-        <element>records</element>
+        <element>sysid</element>
         <help/>
         <hint/>
-        <label>records</label>
+        <label>sysid</label>
         <language>en</language>
         <name>var__m_sys_hub_step_ext_output_331a1bbd3381fa90798ab3373e5c7b07</name>
         <plural/>
         <sys_class_name>sys_documentation</sys_class_name>
         <sys_created_by>prasad.n</sys_created_by>
-        <sys_created_on>2025-11-07 12:26:18</sys_created_on>
-        <sys_id>331a1bbd3381fa90798ab3373e5c7b11</sys_id>
+        <sys_created_on>2025-11-14 08:03:06</sys_created_on>
+        <sys_id>3001ae403351be10798ab3373e5c7b87</sys_id>
         <sys_mod_count>0</sys_mod_count>
         <sys_name/>
         <sys_package display_value="DeTrak" source="x_rptp_detrak">9be990512b89f610c692feb2f291bf19</sys_package>
@@ -440,11 +898,723 @@
         <sys_scope display_value="DeTrak">9be990512b89f610c692feb2f291bf19</sys_scope>
         <sys_update_name/>
         <sys_updated_by>prasad.n</sys_updated_by>
-        <sys_updated_on>2025-11-07 12:26:18</sys_updated_on>
+        <sys_updated_on>2025-11-14 08:03:06</sys_updated_on>
         <url/>
         <url_target/>
     </sys_documentation>
-    <sys_hub_action_input action="delete_multiple" query="model=4fb917b93381fa90798ab3373e5c7b0b^sys_idNOT INb71a537d3381fa90798ab3373e5c7b1f"/>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>tablename</element>
+        <help/>
+        <hint/>
+        <label>tablename</label>
+        <language>en</language>
+        <name>var__m_sys_hub_step_ext_output_331a1bbd3381fa90798ab3373e5c7b07</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>prasad.n</sys_created_by>
+        <sys_created_on>2025-11-14 08:03:06</sys_created_on>
+        <sys_id>7401ae403351be10798ab3373e5c7b83</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="DeTrak" source="x_rptp_detrak">9be990512b89f610c692feb2f291bf19</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="DeTrak">9be990512b89f610c692feb2f291bf19</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>prasad.n</sys_updated_by>
+        <sys_updated_on>2025-11-14 08:03:06</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_hub_step_instance action="INSERT_OR_UPDATE">
+        <action display_value="Fetch Records from URL Query">4fb917b93381fa90798ab3373e5c7b0b</action>
+        <cid>66f9140c-f47b-4d13-9ed4-d2f8a1860021</cid>
+        <error_handling_type>1</error_handling_type>
+        <extended_inputs/>
+        <extended_inputs/>
+        <extended_outputs/>
+        <icon/>
+        <inputs/>
+        <label>Update Records using sysID</label>
+        <order>3</order>
+        <outputs/>
+        <section/>
+        <step_type display_value="Script">106afb6647032200b4fad7527c9a71e7</step_type>
+        <sys_created_by>prasad.n</sys_created_by>
+        <sys_created_on>2025-11-14 11:02:09</sys_created_on>
+        <sys_id>3bf90b4433d5be10798ab3373e5c7bcf</sys_id>
+        <sys_mod_count>6</sys_mod_count>
+        <sys_scope display_value="DeTrak">9be990512b89f610c692feb2f291bf19</sys_scope>
+        <sys_updated_by>prasad.n</sys_updated_by>
+        <sys_updated_on>2025-11-14 11:21:32</sys_updated_on>
+    </sys_hub_step_instance>
+    <sys_variable_value action="delete_multiple" query="document_key=3bf90b4433d5be10798ab3373e5c7bcf"/>
+    <sys_variable_value action="INSERT_OR_UPDATE">
+        <document>sys_hub_step_instance</document>
+        <document_key>3bf90b4433d5be10798ab3373e5c7bcf</document_key>
+        <order>400</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>prasad.n</sys_created_by>
+        <sys_created_on>2025-11-14 11:02:10</sys_created_on>
+        <sys_id>3bf90b4433d5be10798ab3373e5c7bed</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>prasad.n</sys_updated_by>
+        <sys_updated_on>2025-11-14 11:02:10</sys_updated_on>
+        <value>35aa573fd7802200bdbaee5b5e610375</value>
+        <variable display_value="MID Application">f5e56d79b3101300176b051a16a8dce4</variable>
+    </sys_variable_value>
+    <sys_variable_value action="INSERT_OR_UPDATE">
+        <document>sys_hub_step_instance</document>
+        <document_key>3bf90b4433d5be10798ab3373e5c7bcf</document_key>
+        <order>600</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>prasad.n</sys_created_by>
+        <sys_created_on>2025-11-14 11:02:10</sys_created_on>
+        <sys_id>fbf90b4433d5be10798ab3373e5c7bed</sys_id>
+        <sys_mod_count>5</sys_mod_count>
+        <sys_updated_by>prasad.n</sys_updated_by>
+        <sys_updated_on>2025-11-14 11:21:32</sys_updated_on>
+        <value>(function execute(inputs, outputs) {&#13;
+    try {&#13;
+        var tableName = inputs.tablename;&#13;
+        var sysIdList = inputs.sysid;&#13;
+        var keyField = inputs.key;&#13;
+&#13;
+        if (!tableName || !sysIdList || !keyField) {&#13;
+            outputs.status = JSON.stringify({&#13;
+                error: "Missing required inputs: tablename, sysid, key"&#13;
+            });&#13;
+            return;&#13;
+        }&#13;
+&#13;
+        // Convert sysIdList from JSON string → array&#13;
+        if (typeof sysIdList === "string") {&#13;
+            try {&#13;
+                sysIdList = JSON.parse(sysIdList);&#13;
+            } catch (err) {&#13;
+                sysIdList = [sysIdList];&#13;
+            }&#13;
+        }&#13;
+&#13;
+        var updated = [];&#13;
+        var notFound = [];&#13;
+        var fieldMissing = [];&#13;
+&#13;
+        for (var i = 0; i &lt; sysIdList.length; i++) {&#13;
+            var sysid = sysIdList[i];&#13;
+            var gr = new GlideRecord(tableName);&#13;
+&#13;
+            if (gr.get(sysid)) {&#13;
+&#13;
+                // Check if Boolean field exists&#13;
+                if (!gr.isValidField(keyField)) {&#13;
+                    fieldMissing.push(keyField);&#13;
+                    continue;&#13;
+                }&#13;
+&#13;
+                // PROPER BOOLEAN VALUE&#13;
+                gr.setValue(keyField, true);&#13;
+&#13;
+                var updateSysId = gr.update();&#13;
+&#13;
+                if (updateSysId) {&#13;
+                    updated.push(sysid);&#13;
+                } else {&#13;
+                    notFound.push(sysid);&#13;
+                }&#13;
+&#13;
+            } else {&#13;
+                notFound.push(sysid);&#13;
+            }&#13;
+        }&#13;
+&#13;
+        outputs.updated_records = JSON.stringify(updated);&#13;
+        outputs.not_found = JSON.stringify(notFound);&#13;
+        outputs.missing_field = JSON.stringify(fieldMissing);&#13;
+&#13;
+        outputs.status = JSON.stringify({&#13;
+            "Step Status": {&#13;
+                "code": 0,&#13;
+                "message": "Success"&#13;
+            }&#13;
+        });&#13;
+&#13;
+    } catch (e) {&#13;
+        outputs.status = JSON.stringify({ error: e.message });&#13;
+    }&#13;
+})(inputs, outputs);&#13;
+</value>
+        <variable display_value="Script">71aa7f6647032200b4fad7527c9a719b</variable>
+    </sys_variable_value>
+    <sys_element_mapping action="delete_multiple" query="id=3bf90b4433d5be10798ab3373e5c7bcf"/>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>application</field>
+        <id>3bf90b4433d5be10798ab3373e5c7bcf</id>
+        <sys_created_by>prasad.n</sys_created_by>
+        <sys_created_on>2025-11-14 11:02:10</sys_created_on>
+        <sys_id>f3f90b4433d5be10798ab3373e5c7bed</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>prasad.n</sys_updated_by>
+        <sys_updated_on>2025-11-14 11:02:10</sys_updated_on>
+        <table>var__m_sys_flow_step_definition_input_106afb6647032200b4fad7527c9a71e7</table>
+        <value/>
+    </sys_element_mapping>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>key</field>
+        <id>3bf90b4433d5be10798ab3373e5c7bcf</id>
+        <sys_created_by>prasad.n</sys_created_by>
+        <sys_created_on>2025-11-14 11:02:10</sys_created_on>
+        <sys_id>f7f90b4433d5be10798ab3373e5c7bee</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>prasad.n</sys_updated_by>
+        <sys_updated_on>2025-11-14 11:02:10</sys_updated_on>
+        <table>var__m_sys_hub_step_ext_input_3bf90b4433d5be10798ab3373e5c7bcf</table>
+        <value>{{step[33f4f4d7-6fcb-4949-877b-d775d4c7694f].key}}</value>
+    </sys_element_mapping>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>script</field>
+        <id>3bf90b4433d5be10798ab3373e5c7bcf</id>
+        <sys_created_by>prasad.n</sys_created_by>
+        <sys_created_on>2025-11-14 11:02:10</sys_created_on>
+        <sys_id>b7f90b4433d5be10798ab3373e5c7bed</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>prasad.n</sys_updated_by>
+        <sys_updated_on>2025-11-14 11:02:10</sys_updated_on>
+        <table>var__m_sys_flow_step_definition_input_106afb6647032200b4fad7527c9a71e7</table>
+        <value/>
+    </sys_element_mapping>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>sysid</field>
+        <id>3bf90b4433d5be10798ab3373e5c7bcf</id>
+        <sys_created_by>prasad.n</sys_created_by>
+        <sys_created_on>2025-11-14 11:05:54</sys_created_on>
+        <sys_id>beda4b0833d5be10798ab3373e5c7b5e</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>prasad.n</sys_updated_by>
+        <sys_updated_on>2025-11-14 11:05:54</sys_updated_on>
+        <table>var__m_sys_hub_step_ext_input_3bf90b4433d5be10798ab3373e5c7bcf</table>
+        <value>{{step[5c1209ed-95d9-46ea-833e-ade8c94b1fad].sysid}}</value>
+    </sys_element_mapping>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>sysids</field>
+        <id>3bf90b4433d5be10798ab3373e5c7bcf</id>
+        <sys_created_by>prasad.n</sys_created_by>
+        <sys_created_on>2025-11-14 11:02:10</sys_created_on>
+        <sys_id>bbf90b4433d5be10798ab3373e5c7bee</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>prasad.n</sys_updated_by>
+        <sys_updated_on>2025-11-14 11:02:10</sys_updated_on>
+        <table>var__m_sys_hub_step_ext_input_3bf90b4433d5be10798ab3373e5c7bcf</table>
+        <value>{{step[5c1209ed-95d9-46ea-833e-ade8c94b1fad].sysid}}</value>
+    </sys_element_mapping>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>tablename</field>
+        <id>3bf90b4433d5be10798ab3373e5c7bcf</id>
+        <sys_created_by>prasad.n</sys_created_by>
+        <sys_created_on>2025-11-14 11:02:10</sys_created_on>
+        <sys_id>37f90b4433d5be10798ab3373e5c7bee</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>prasad.n</sys_updated_by>
+        <sys_updated_on>2025-11-14 11:02:10</sys_updated_on>
+        <table>var__m_sys_hub_step_ext_input_3bf90b4433d5be10798ab3373e5c7bcf</table>
+        <value>{{step[5c1209ed-95d9-46ea-833e-ade8c94b1fad].tablename}}</value>
+    </sys_element_mapping>
+    <sys_element_mapping action="delete_multiple" query="table=var__m_sys_hub_step_ext_output_3bf90b4433d5be10798ab3373e5c7bcf^id=3bf90b4433d5be10798ab3373e5c7bcf"/>
+    <sys_element_mapping action="delete_multiple" query="table=var__m_sys_flow_step_definition_input_106afb6647032200b4fad7527c9a71e7^id=3bf90b4433d5be10798ab3373e5c7bcf"/>
+    <sys_translated_text action="delete_multiple" query="documentkey=3bf90b4433d5be10798ab3373e5c7bcf"/>
+    <sys_hub_step_ext_input action="delete_multiple" query="model=3bf90b4433d5be10798ab3373e5c7bcf^sys_idNOT INaeda0b0833d5be10798ab3373e5c7bfa,bbf90b4433d5be10798ab3373e5c7bd2,fff90b4433d5be10798ab3373e5c7bd7"/>
+    <sys_hub_step_ext_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=string,uiTypeLabel=String</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>sysid</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="String">string</internal_type>
+        <label/>
+        <mandatory>true</mandatory>
+        <max_length>8000</max_length>
+        <model display_value="Update Records using sysID">3bf90b4433d5be10798ab3373e5c7bcf</model>
+        <model_id>3bf90b4433d5be10798ab3373e5c7bcf</model_id>
+        <model_table>sys_hub_step_instance</model_table>
+        <name>var__m_sys_hub_step_ext_input_3bf90b4433d5be10798ab3373e5c7bcf</name>
+        <next_element/>
+        <order>100</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_step_ext_input</sys_class_name>
+        <sys_created_by>prasad.n</sys_created_by>
+        <sys_created_on>2025-11-14 11:05:54</sys_created_on>
+        <sys_id>aeda0b0833d5be10798ab3373e5c7bfa</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="DeTrak">9be990512b89f610c692feb2f291bf19</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>prasad.n</sys_updated_by>
+        <sys_updated_on>2025-11-14 11:05:54</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <u_payload/>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_step_ext_input>
+    <sys_hub_step_ext_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=string,uiTypeLabel=String</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>tablename</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="String">string</internal_type>
+        <label/>
+        <mandatory>true</mandatory>
+        <max_length>8000</max_length>
+        <model display_value="Update Records using sysID">3bf90b4433d5be10798ab3373e5c7bcf</model>
+        <model_id>3bf90b4433d5be10798ab3373e5c7bcf</model_id>
+        <model_table>sys_hub_step_instance</model_table>
+        <name>var__m_sys_hub_step_ext_input_3bf90b4433d5be10798ab3373e5c7bcf</name>
+        <next_element/>
+        <order>0</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_step_ext_input</sys_class_name>
+        <sys_created_by>prasad.n</sys_created_by>
+        <sys_created_on>2025-11-14 11:02:09</sys_created_on>
+        <sys_id>bbf90b4433d5be10798ab3373e5c7bd2</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="DeTrak">9be990512b89f610c692feb2f291bf19</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>prasad.n</sys_updated_by>
+        <sys_updated_on>2025-11-14 11:02:09</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <u_payload/>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_step_ext_input>
+    <sys_hub_step_ext_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=string,uiTypeLabel=String</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>key</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="String">string</internal_type>
+        <label/>
+        <mandatory>true</mandatory>
+        <max_length>8000</max_length>
+        <model display_value="Update Records using sysID">3bf90b4433d5be10798ab3373e5c7bcf</model>
+        <model_id>3bf90b4433d5be10798ab3373e5c7bcf</model_id>
+        <model_table>sys_hub_step_instance</model_table>
+        <name>var__m_sys_hub_step_ext_input_3bf90b4433d5be10798ab3373e5c7bcf</name>
+        <next_element/>
+        <order>200</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_step_ext_input</sys_class_name>
+        <sys_created_by>prasad.n</sys_created_by>
+        <sys_created_on>2025-11-14 11:02:10</sys_created_on>
+        <sys_id>fff90b4433d5be10798ab3373e5c7bd7</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="DeTrak">9be990512b89f610c692feb2f291bf19</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>prasad.n</sys_updated_by>
+        <sys_updated_on>2025-11-14 11:02:10</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <u_payload/>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_step_ext_input>
+    <sys_hub_step_ext_output action="delete_multiple" query="model=3bf90b4433d5be10798ab3373e5c7bcf^sys_idNOT IN4f0a4f4433d5be10798ab3373e5c7b79"/>
+    <sys_complex_object action="INSERT_OR_UPDATE">
+        <label/>
+        <name>FDe09a4bc46fd5be10ae422e5a73897c60</name>
+        <namespace>FlowDesigner</namespace>
+        <scope_name>9be990512b89f610c692feb2f291bf19</scope_name>
+        <serialized_content>{"FlowDesigner:FDe09a4bc46fd5be10ae422e5a73897c60":{"$COCollectionField":["String"],"$COCollectionField.$field_facets":{"SimpleMapFacet":"{\"up-shift-collection-level\":\"true\"}"}},"FlowDesigner:FDe09a4bc46fd5be10ae422e5a73897c60.$type_facets":{"SimpleMapFacet":"{\"sourceId\":\"\",\"choiceOption\":\"\",\"default_value\":\"\",\"child_hint\":\"\",\"child_maxsize\":\"\",\"label\":\"status\",\"mandatory\":\"false\",\"child_name\":\"status_child0\",\"uiUniqueId\":\"7fafc8a3-c6a4-4a58-9450-7cf438941ba2\",\"uiTypeLabel\":\"Array.String\",\"co_type_name\":\"FDe09a4bc46fd5be10ae422e5a73897c60\",\"child_label\":\"status_child0\",\"child_type_label\":\"String\",\"element_mapping_provider\":\"com.glide.flow_design.action.data.FlowDesignVariableMapper\",\"read_only\":\"false\",\"sourceUiUniqueId\":\"\",\"sourceType\":\"\",\"hint\":\"\",\"uiType\":\"array.string\",\"child_defaultValue\":\"\",\"child_type\":\"string\",\"order\":\"1\",\"max_length\":\"65000\",\"child_uiUniqueId\":\"8a67dcdb-e415-410a-8978-1fd49780caab\"}"}}</serialized_content>
+        <sys_class_name>sys_complex_object</sys_class_name>
+        <sys_created_by>prasad.n</sys_created_by>
+        <sys_created_on>2025-11-14 11:04:40</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>a49a4bc433d5be10798ab3373e5c7b60</sys_id>
+        <sys_mod_count>8</sys_mod_count>
+        <sys_name/>
+        <sys_overrides/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="DeTrak">9be990512b89f610c692feb2f291bf19</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>prasad.n</sys_updated_by>
+        <sys_updated_on>2025-11-14 11:55:08</sys_updated_on>
+        <type>complex_object_collection</type>
+    </sys_complex_object>
+    <sys_hub_step_ext_output action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>child_label=status_child0,child_name=status_child0,child_type=string,child_type_label=String,child_uiUniqueId=8a67dcdb-e415-410a-8978-1fd49780caab,co_type_name=FDe09a4bc46fd5be10ae422e5a73897c60,element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=array.string,uiTypeLabel=Array.String,uiUniqueId=7fafc8a3-c6a4-4a58-9450-7cf438941ba2</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>status</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="String">string</internal_type>
+        <label>status</label>
+        <mandatory>false</mandatory>
+        <max_length>65000</max_length>
+        <model display_value="Update Records using sysID">3bf90b4433d5be10798ab3373e5c7bcf</model>
+        <model_id>3bf90b4433d5be10798ab3373e5c7bcf</model_id>
+        <model_table>sys_hub_step_instance</model_table>
+        <name>var__m_sys_hub_step_ext_output_3bf90b4433d5be10798ab3373e5c7bcf</name>
+        <next_element/>
+        <order>1</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_step_ext_output</sys_class_name>
+        <sys_created_by>prasad.n</sys_created_by>
+        <sys_created_on>2025-11-14 11:02:22</sys_created_on>
+        <sys_id>4f0a4f4433d5be10798ab3373e5c7b79</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="DeTrak">9be990512b89f610c692feb2f291bf19</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>prasad.n</sys_updated_by>
+        <sys_updated_on>2025-11-14 11:04:40</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <u_payload/>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_step_ext_output>
+    <sys_hub_input_scripts action="delete_multiple" query="instance=3bf90b4433d5be10798ab3373e5c7bcf"/>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>status</element>
+        <help/>
+        <hint/>
+        <label>status</label>
+        <language>en</language>
+        <name>var__m_sys_hub_step_ext_output_3bf90b4433d5be10798ab3373e5c7bcf</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>prasad.n</sys_created_by>
+        <sys_created_on>2025-11-14 11:02:23</sys_created_on>
+        <sys_id>430a4f4433d5be10798ab3373e5c7b7d</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="DeTrak" source="x_rptp_detrak">9be990512b89f610c692feb2f291bf19</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="DeTrak">9be990512b89f610c692feb2f291bf19</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>prasad.n</sys_updated_by>
+        <sys_updated_on>2025-11-14 11:02:23</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_hub_action_input action="delete_multiple" query="model=4fb917b93381fa90798ab3373e5c7b0b^sys_idNOT IN2bf90b4433d5be10798ab3373e5c7b68,b71a537d3381fa90798ab3373e5c7b1f"/>
+    <sys_complex_object action="INSERT_OR_UPDATE">
+        <label/>
+        <name>FD63f90b44bcd5be10e13c44beba741b66</name>
+        <namespace>FlowDesigner</namespace>
+        <scope_name>9be990512b89f610c692feb2f291bf19</scope_name>
+        <serialized_content>{"FlowDesigner:FD63f90b44bcd5be10e13c44beba741b66":{"$COCollectionField":["String"],"$COCollectionField.$field_facets":{"SimpleMapFacet":"{\"up-shift-collection-level\":\"true\"}"}},"FlowDesigner:FD63f90b44bcd5be10e13c44beba741b66.$type_facets":{"SimpleMapFacet":"{\"sourceId\":\"\",\"choiceOption\":\"\",\"default_value\":\"\",\"child_hint\":\"\",\"child_maxsize\":\"\",\"label\":\"variable\",\"mandatory\":\"false\",\"child_name\":\"variable_child0\",\"uiUniqueId\":\"1f6ebf74-91a6-4441-9750-ad4a3fca44fc\",\"uiTypeLabel\":\"Array.String\",\"co_type_name\":\"FD63f90b44bcd5be10e13c44beba741b66\",\"child_label\":\"variable_child0\",\"child_type_label\":\"String\",\"element_mapping_provider\":\"com.glide.flow_design.action.data.FlowDesignVariableMapper\",\"read_only\":\"false\",\"sourceUiUniqueId\":\"\",\"sourceType\":\"\",\"hint\":\"\",\"uiType\":\"array.string\",\"child_defaultValue\":\"\",\"child_type\":\"string\",\"order\":\"2\",\"max_length\":\"65000\",\"child_uiUniqueId\":\"b15dc8c3-7192-47ac-a9b6-ed1ad5681d3d\"}"}}</serialized_content>
+        <sys_class_name>sys_complex_object</sys_class_name>
+        <sys_created_by>prasad.n</sys_created_by>
+        <sys_created_on>2025-11-14 11:02:09</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>27f90b4433d5be10798ab3373e5c7b66</sys_id>
+        <sys_mod_count>11</sys_mod_count>
+        <sys_name/>
+        <sys_overrides/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="DeTrak">9be990512b89f610c692feb2f291bf19</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>prasad.n</sys_updated_by>
+        <sys_updated_on>2025-11-14 11:55:07</sys_updated_on>
+        <type>complex_object_collection</type>
+    </sys_complex_object>
+    <sys_hub_action_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>child_label=variable_child0,child_name=variable_child0,child_type=string,child_type_label=String,child_uiUniqueId=b15dc8c3-7192-47ac-a9b6-ed1ad5681d3d,co_type_name=FD63f90b44bcd5be10e13c44beba741b66,element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=array.string,uiTypeLabel=Array.String,uiUniqueId=1f6ebf74-91a6-4441-9750-ad4a3fca44fc</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>variable</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="String">string</internal_type>
+        <label>variable</label>
+        <mandatory>false</mandatory>
+        <max_length>65000</max_length>
+        <model display_value="Fetch Records from URL Query">4fb917b93381fa90798ab3373e5c7b0b</model>
+        <model_id>4fb917b93381fa90798ab3373e5c7b0b</model_id>
+        <model_table>sys_hub_action_type_definition</model_table>
+        <name>var__m_sys_hub_action_input_4fb917b93381fa90798ab3373e5c7b0b</name>
+        <next_element/>
+        <order>2</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_action_input</sys_class_name>
+        <sys_created_by>prasad.n</sys_created_by>
+        <sys_created_on>2025-11-14 11:02:09</sys_created_on>
+        <sys_id>2bf90b4433d5be10798ab3373e5c7b68</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="DeTrak">9be990512b89f610c692feb2f291bf19</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>prasad.n</sys_updated_by>
+        <sys_updated_on>2025-11-14 11:02:09</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <u_payload/>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_action_input>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=2bf90b4433d5be10798ab3373e5c7b68"/>
     <sys_hub_action_input action="INSERT_OR_UPDATE">
         <active>true</active>
         <array>false</array>
@@ -530,7 +1700,95 @@
         <xml_view>false</xml_view>
     </sys_hub_action_input>
     <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=b71a537d3381fa90798ab3373e5c7b1f"/>
-    <sys_hub_action_output action="delete_multiple" query="model=4fb917b93381fa90798ab3373e5c7b0b^sys_idNOT IN482a1bbd3381fa90798ab3373e5c7b21,842a1bbd3381fa90798ab3373e5c7b1c,d03a1fbd3381fa90798ab3373e5c7bf9"/>
+    <sys_hub_action_output action="delete_multiple" query="model=4fb917b93381fa90798ab3373e5c7b0b^sys_idNOT IN470697083359be10798ab3373e5c7be0,482a1bbd3381fa90798ab3373e5c7b21,842a1bbd3381fa90798ab3373e5c7b1c,cb0697083359be10798ab3373e5c7be7,d03a1fbd3381fa90798ab3373e5c7bf9"/>
+    <sys_hub_action_output action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,pwd2droppable=true,uiType=string,uiTypeLabel=String,uiUniqueId=5001c820-46c2-4987-bb7e-b55f1f6808d7</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>tablename</element>
+        <element_prototype/>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_link/>
+        <internal_type display_value="String">string</internal_type>
+        <label>tablename</label>
+        <mandatory>false</mandatory>
+        <max_length>8000</max_length>
+        <model display_value="Fetch Records from URL Query">4fb917b93381fa90798ab3373e5c7b0b</model>
+        <model_id>4fb917b93381fa90798ab3373e5c7b0b</model_id>
+        <model_table>sys_hub_action_type_definition</model_table>
+        <name>var__m_sys_hub_action_output_4fb917b93381fa90798ab3373e5c7b0b</name>
+        <next_element/>
+        <order>2</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_action_output</sys_class_name>
+        <sys_created_by>prasad.n</sys_created_by>
+        <sys_created_on>2025-11-14 11:54:48</sys_created_on>
+        <sys_id>470697083359be10798ab3373e5c7be0</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="DeTrak">9be990512b89f610c692feb2f291bf19</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>prasad.n</sys_updated_by>
+        <sys_updated_on>2025-11-14 11:55:08</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <u_payload/>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_action_output>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=470697083359be10798ab3373e5c7be0"/>
+    <sys_hub_input_scripts action="delete_multiple" query="instance=470697083359be10798ab3373e5c7be0"/>
     <sys_hub_action_output action="INSERT_OR_UPDATE">
         <active>true</active>
         <array>false</array>
@@ -578,7 +1836,7 @@
         <model_table>sys_hub_action_type_definition</model_table>
         <name>var__m_sys_hub_action_output_4fb917b93381fa90798ab3373e5c7b0b</name>
         <next_element/>
-        <order>3</order>
+        <order>5</order>
         <primary>false</primary>
         <read_only>false</read_only>
         <read_roles/>
@@ -596,14 +1854,14 @@
         <sys_created_by>prasad.n</sys_created_by>
         <sys_created_on>2025-11-07 12:26:18</sys_created_on>
         <sys_id>482a1bbd3381fa90798ab3373e5c7b21</sys_id>
-        <sys_mod_count>5</sys_mod_count>
+        <sys_mod_count>65</sys_mod_count>
         <sys_name/>
         <sys_package/>
         <sys_policy/>
         <sys_scope display_value="DeTrak">9be990512b89f610c692feb2f291bf19</sys_scope>
         <sys_update_name/>
         <sys_updated_by>prasad.n</sys_updated_by>
-        <sys_updated_on>2025-11-07 12:28:28</sys_updated_on>
+        <sys_updated_on>2025-11-14 11:55:08</sys_updated_on>
         <table_reference>false</table_reference>
         <text_index>false</text_index>
         <u_payload/>
@@ -666,7 +1924,7 @@
         <model_table>sys_hub_action_type_definition</model_table>
         <name>var__m_sys_hub_action_output_4fb917b93381fa90798ab3373e5c7b0b</name>
         <next_element/>
-        <order>2</order>
+        <order>3</order>
         <primary>false</primary>
         <read_only>false</read_only>
         <read_roles/>
@@ -684,14 +1942,14 @@
         <sys_created_by>prasad.n</sys_created_by>
         <sys_created_on>2025-11-07 12:26:18</sys_created_on>
         <sys_id>842a1bbd3381fa90798ab3373e5c7b1c</sys_id>
-        <sys_mod_count>1</sys_mod_count>
+        <sys_mod_count>2</sys_mod_count>
         <sys_name/>
         <sys_package/>
         <sys_policy/>
         <sys_scope display_value="DeTrak">9be990512b89f610c692feb2f291bf19</sys_scope>
         <sys_update_name/>
         <sys_updated_by>prasad.n</sys_updated_by>
-        <sys_updated_on>2025-11-07 12:26:36</sys_updated_on>
+        <sys_updated_on>2025-11-14 11:54:48</sys_updated_on>
         <table_reference>false</table_reference>
         <text_index>false</text_index>
         <u_payload/>
@@ -707,6 +1965,94 @@
     </sys_hub_action_output>
     <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=842a1bbd3381fa90798ab3373e5c7b1c"/>
     <sys_hub_input_scripts action="delete_multiple" query="instance=842a1bbd3381fa90798ab3373e5c7b1c"/>
+    <sys_hub_action_output action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,pwd2droppable=true,uiType=string,uiTypeLabel=String,uiUniqueId=6359639f-0cd7-40b0-83fe-c1e564d98570</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>key</element>
+        <element_prototype/>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_link/>
+        <internal_type display_value="String">string</internal_type>
+        <label>key</label>
+        <mandatory>false</mandatory>
+        <max_length>8000</max_length>
+        <model display_value="Fetch Records from URL Query">4fb917b93381fa90798ab3373e5c7b0b</model>
+        <model_id>4fb917b93381fa90798ab3373e5c7b0b</model_id>
+        <model_table>sys_hub_action_type_definition</model_table>
+        <name>var__m_sys_hub_action_output_4fb917b93381fa90798ab3373e5c7b0b</name>
+        <next_element/>
+        <order>4</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_action_output</sys_class_name>
+        <sys_created_by>prasad.n</sys_created_by>
+        <sys_created_on>2025-11-14 11:54:48</sys_created_on>
+        <sys_id>cb0697083359be10798ab3373e5c7be7</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="DeTrak">9be990512b89f610c692feb2f291bf19</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>prasad.n</sys_updated_by>
+        <sys_updated_on>2025-11-14 11:55:08</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <u_payload/>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_action_output>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=cb0697083359be10798ab3373e5c7be7"/>
+    <sys_hub_input_scripts action="delete_multiple" query="instance=cb0697083359be10798ab3373e5c7be7"/>
     <sys_hub_action_output action="INSERT_OR_UPDATE">
         <active>true</active>
         <array>false</array>
@@ -830,7 +2176,53 @@
         <url/>
         <url_target/>
     </sys_documentation>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>variable</element>
+        <help/>
+        <hint/>
+        <label>variable</label>
+        <language>en</language>
+        <name>var__m_sys_hub_action_input_4fb917b93381fa90798ab3373e5c7b0b</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>prasad.n</sys_created_by>
+        <sys_created_on>2025-11-14 11:02:09</sys_created_on>
+        <sys_id>b3f90b4433d5be10798ab3373e5c7b6c</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="DeTrak" source="x_rptp_detrak">9be990512b89f610c692feb2f291bf19</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="DeTrak">9be990512b89f610c692feb2f291bf19</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>prasad.n</sys_updated_by>
+        <sys_updated_on>2025-11-14 11:02:09</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
     <sys_choice action="delete_multiple" query="name=var__m_sys_hub_action_input_4fb917b93381fa90798ab3373e5c7b0b"/>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>tablename</element>
+        <help/>
+        <hint/>
+        <label>tablename</label>
+        <language>en</language>
+        <name>var__m_sys_hub_action_output_4fb917b93381fa90798ab3373e5c7b0b</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>prasad.n</sys_created_by>
+        <sys_created_on>2025-11-14 11:54:48</sys_created_on>
+        <sys_id>030697083359be10798ab3373e5c7be4</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="DeTrak" source="x_rptp_detrak">9be990512b89f610c692feb2f291bf19</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="DeTrak">9be990512b89f610c692feb2f291bf19</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>prasad.n</sys_updated_by>
+        <sys_updated_on>2025-11-14 11:54:48</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
     <sys_documentation action="INSERT_OR_UPDATE">
         <element>__action_status__</element>
         <help/>
@@ -851,6 +2243,29 @@
         <sys_update_name/>
         <sys_updated_by>prasad.n</sys_updated_by>
         <sys_updated_on>2025-11-07 12:26:18</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>key</element>
+        <help/>
+        <hint/>
+        <label>key</label>
+        <language>en</language>
+        <name>var__m_sys_hub_action_output_4fb917b93381fa90798ab3373e5c7b0b</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>prasad.n</sys_created_by>
+        <sys_created_on>2025-11-14 11:54:48</sys_created_on>
+        <sys_id>4f0697083359be10798ab3373e5c7bea</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="DeTrak" source="x_rptp_detrak">9be990512b89f610c692feb2f291bf19</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="DeTrak">9be990512b89f610c692feb2f291bf19</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>prasad.n</sys_updated_by>
+        <sys_updated_on>2025-11-14 11:54:48</sys_updated_on>
         <url/>
         <url_target/>
     </sys_documentation>
@@ -905,17 +2320,17 @@
     <sys_hub_action_plan action="INSERT_OR_UPDATE">
         <action_id display_value="Fetch Records from URL Query">4fb917b93381fa90798ab3373e5c7b0b</action_id>
         <plan>{"type":"PlanProxy","persistor":{"@class":".ChunkingPlanPersistor","table":"sys_hub_action_plan","id":"dc2a5bbd3381fa90798ab3373e5c7b1c","name":"plan","plan_signature":null}}</plan>
-        <snapshot>44aa5b3133c1fa90798ab3373e5c7b06</snapshot>
+        <snapshot>3026df083359be10798ab3373e5c7b14</snapshot>
         <sys_created_by>prasad.n</sys_created_by>
         <sys_created_on>2025-11-07 12:26:20</sys_created_on>
         <sys_domain>global</sys_domain>
         <sys_domain_path>/</sys_domain_path>
         <sys_id>dc2a5bbd3381fa90798ab3373e5c7b1c</sys_id>
-        <sys_mod_count>2</sys_mod_count>
+        <sys_mod_count>3</sys_mod_count>
         <sys_overrides/>
         <sys_scope/>
         <sys_updated_by>prasad.n</sys_updated_by>
-        <sys_updated_on>2025-11-07 12:28:30</sys_updated_on>
+        <sys_updated_on>2025-11-14 11:55:13</sys_updated_on>
     </sys_hub_action_plan>
     <sys_hub_action_type_snapshot action="INSERT_OR_UPDATE">
         <access>public</access>
@@ -932,7 +2347,7 @@
         <description/>
         <flow_priority/>
         <internal_name>fetch_records_from_url_query</internal_name>
-        <label_cache>[{"name":"{{action.input_url}}","label":"action➛input_url","type":"action","ref":"","reference_display":"","base_type":"string","parent_table_name":"","column_name":"","choices":null,"attributes":{}},{"name":"{{step[5c1209ed-95d9-46ea-833e-ade8c94b1fad].records}}","label":"step➛Script step➛records","type":"step","ref":"","reference_display":"","base_type":"string","parent_table_name":"","column_name":"","choices":null,"attributes":{"uiTypeLabel":"String","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper","uiType":"string","uiUniqueId":"049404ce-f689-4db5-93b9-3c0efc9074b2"}}]</label_cache>
+        <label_cache>[{"name":"{{action.input_url}}","label":"action➛input_url","type":"action","ref":"","reference_display":"","base_type":"string","parent_table_name":"","column_name":"","choices":null,"attributes":{}},{"name":"{{action.conditions}}","label":"action➛conditions","type":"action","ref":"","reference_display":"","base_type":"conditions","parent_table_name":"","column_name":"","choices":null,"attributes":{"uiTypeLabel":"Conditions","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper","uiType":"conditions","uiUniqueId":"e9b8c9f0-ca87-485b-ae02-cc22e30b474d"}},{"name":"{{action.variable}}","label":"action➛variable","type":"action","ref":"","reference_display":"","base_type":"array.string","parent_table_name":"","column_name":"","choices":null,"attributes":{}},{"name":"{{step[5c1209ed-95d9-46ea-833e-ade8c94b1fad].tablename}}","label":"step➛Script step➛tablename","type":"step","ref":"","reference_display":"","base_type":"string","parent_table_name":"","column_name":"","choices":null,"attributes":{"uiTypeLabel":"String","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper","uiType":"string","uiUniqueId":"8c02949d-deb1-4fc4-bb8e-51aed75f8384"}},{"name":"{{step[33f4f4d7-6fcb-4949-877b-d775d4c7694f].key}}","label":"step➛Look Up ➛key","type":"step","ref":"","reference_display":"","base_type":"string","parent_table_name":"","column_name":"","choices":null,"attributes":{"uiTypeLabel":"String","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper","uiType":"string","uiUniqueId":"57568b69-655c-4878-aeb8-4b256b0db9fe"}},{"name":"{{step[5c1209ed-95d9-46ea-833e-ade8c94b1fad].sysid}}","label":"step➛Script step➛sysid","type":"step","ref":"","reference_display":"","base_type":"array.string","parent_table_name":"","column_name":"","choices":null,"attributes":{"uiTypeLabel":"Array.String","co_type_name":"FDb801ae40ff51be1043a2c61cf1ba597d","child_label":"sysid_child0","child_type_label":"String","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper","uiType":"array.string","child_type":"string","child_name":"sysid_child0","child_uiUniqueId":"fe66e8a1-60b0-4748-9820-49dba09763b7","uiUniqueId":"e1f25abb-b38c-4ebd-8de1-962bb17fbd92"}}]</label_cache>
         <master>true</master>
         <name>Fetch Records from URL Query</name>
         <natlang/>
@@ -945,7 +2360,7 @@
         <sys_domain>global</sys_domain>
         <sys_domain_path>/</sys_domain_path>
         <sys_id>8c2a1bbd3381fa90798ab3373e5c7b6a</sys_id>
-        <sys_mod_count>1</sys_mod_count>
+        <sys_mod_count>2</sys_mod_count>
         <sys_name/>
         <sys_overrides/>
         <sys_package/>
@@ -953,7 +2368,7 @@
         <sys_scope display_value="DeTrak">9be990512b89f610c692feb2f291bf19</sys_scope>
         <sys_update_name/>
         <sys_updated_by>prasad.n</sys_updated_by>
-        <sys_updated_on>2025-11-07 12:26:37</sys_updated_on>
+        <sys_updated_on>2025-11-14 11:55:09</sys_updated_on>
         <system_level>false</system_level>
         <type/>
     </sys_hub_action_type_snapshot>
@@ -967,10 +2382,10 @@
         <sys_created_by>prasad.n</sys_created_by>
         <sys_created_on>2025-11-07 12:26:19</sys_created_on>
         <sys_id>182a1bbd3381fa90798ab3373e5c7bbc</sys_id>
-        <sys_mod_count>0</sys_mod_count>
+        <sys_mod_count>1</sys_mod_count>
         <sys_updated_by>prasad.n</sys_updated_by>
-        <sys_updated_on>2025-11-07 12:26:19</sys_updated_on>
-        <value>{"version":"1.0","serializationFormat":"JSON","complexObjectSchema":{"FlowDesigner:FDACTIONSTATUS":{"code":"Integer","code.$field_facets":{"SimpleMapFacet":"{\"uiTypeLabel\":\"Integer\",\"read_only\":\"false\",\"hint\":\"\",\"uiType\":\"integer\",\"default_value\":\"\",\"label\":\"Code\",\"action_error_output\":\"true\",\"mandatory\":\"false\",\"order\":\"1\",\"max_length\":\"40\"}"},"message":"String","message.$field_facets":{"SimpleMapFacet":"{\"uiTypeLabel\":\"String\",\"read_only\":\"false\",\"hint\":\"\",\"uiType\":\"string\",\"default_value\":\"\",\"label\":\"Message\",\"action_error_output\":\"true\",\"mandatory\":\"false\",\"order\":\"2\",\"max_length\":\"4000\"}"}},"FlowDesigner:FDACTIONSTATUS.$type_facets":{"SimpleMapFacet":"{\"sourceId\":\"\",\"default_value\":\"\",\"label\":\"Action Status\",\"action_error_output\":\"true\",\"mandatory\":\"false\",\"uiUniqueId\":\"a45d4613-7a55-444e-b057-866dfbfb2ad7\",\"uiTypeLabel\":\"Object\",\"co_type_name\":\"FDACTIONSTATUS\",\"element_mapping_provider\":\"com.glide.flow_design.action.data.FlowDesignVariableMapper\",\"read_only\":\"false\",\"sourceUiUniqueId\":\"\",\"sourceType\":\"\",\"hint\":\"\",\"uiType\":\"object\",\"order\":\"3\",\"max_length\":\"65000\"}"}},"complexObject":{"code":{"$cv":{"$c":"java.lang.String","$v":""}},"message":{"$cv":{"$c":"java.lang.String","$v":""}}}}</value>
+        <sys_updated_on>2025-11-14 11:55:12</sys_updated_on>
+        <value>{"version":"1.0","complexObjectSchema":{"FlowDesigner:FDACTIONSTATUS":{"code":"Integer","code.$field_facets":{"SimpleMapFacet":"{\"uiTypeLabel\":\"Integer\",\"read_only\":\"false\",\"hint\":\"\",\"uiType\":\"integer\",\"mapped\":\"{}\",\"default_value\":\"\",\"label\":\"Code\",\"action_error_output\":\"true\",\"mandatory\":\"false\",\"order\":\"1\",\"max_length\":\"40\"}"},"message":"String","message.$field_facets":{"SimpleMapFacet":"{\"uiTypeLabel\":\"String\",\"read_only\":\"false\",\"hint\":\"\",\"uiType\":\"string\",\"mapped\":\"{}\",\"default_value\":\"\",\"label\":\"Message\",\"action_error_output\":\"true\",\"mandatory\":\"false\",\"order\":\"2\",\"max_length\":\"4000\"}"}},"FlowDesigner:FDACTIONSTATUS.$type_facets":{"SimpleMapFacet":"{\"sourceId\":\"\",\"default_value\":\"\",\"label\":\"Action Status\",\"action_error_output\":\"true\",\"mandatory\":\"false\",\"uiUniqueId\":\"a45d4613-7a55-444e-b057-866dfbfb2ad7\",\"uiTypeLabel\":\"Object\",\"co_type_name\":\"FDACTIONSTATUS\",\"element_mapping_provider\":\"com.glide.flow_design.action.data.FlowDesignVariableMapper\",\"read_only\":\"false\",\"sourceUiUniqueId\":\"\",\"sourceType\":\"\",\"hint\":\"\",\"uiType\":\"object\",\"order\":\"3\",\"max_length\":\"65000\"}"}},"complexObject":{"code":{"$cv":{"$c":"java.lang.String","$v":""}},"message":{"$cv":{"$c":"java.lang.String","$v":""}}},"serializationFormat":"JSON"}</value>
         <variable display_value="Action Status">582a1bbd3381fa90798ab3373e5c7bad</variable>
     </sys_variable_value>
     <sys_variable_value action="INSERT_OR_UPDATE">
@@ -989,16 +2404,40 @@
     </sys_variable_value>
     <sys_element_mapping action="delete_multiple" query="id=8c2a1bbd3381fa90798ab3373e5c7b6a"/>
     <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>key</field>
+        <id>8c2a1bbd3381fa90798ab3373e5c7b6a</id>
+        <sys_created_by>prasad.n</sys_created_by>
+        <sys_created_on>2025-11-14 11:55:12</sys_created_on>
+        <sys_id>b826df083359be10798ab3373e5c7b11</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>prasad.n</sys_updated_by>
+        <sys_updated_on>2025-11-14 11:55:12</sys_updated_on>
+        <table>var__m_sys_hub_action_output_8c2a1bbd3381fa90798ab3373e5c7b6a</table>
+        <value>{{step[33f4f4d7-6fcb-4949-877b-d775d4c7694f].key}}</value>
+    </sys_element_mapping>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
         <field>records</field>
         <id>8c2a1bbd3381fa90798ab3373e5c7b6a</id>
         <sys_created_by>prasad.n</sys_created_by>
         <sys_created_on>2025-11-07 12:26:37</sys_created_on>
         <sys_id>a83a5fbd3381fa90798ab3373e5c7b97</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_updated_by>prasad.n</sys_updated_by>
+        <sys_updated_on>2025-11-14 11:55:12</sys_updated_on>
+        <table>var__m_sys_hub_action_output_8c2a1bbd3381fa90798ab3373e5c7b6a</table>
+        <value>{{step[5c1209ed-95d9-46ea-833e-ade8c94b1fad].sysid}}</value>
+    </sys_element_mapping>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>tablename</field>
+        <id>8c2a1bbd3381fa90798ab3373e5c7b6a</id>
+        <sys_created_by>prasad.n</sys_created_by>
+        <sys_created_on>2025-11-14 11:55:12</sys_created_on>
+        <sys_id>3426df083359be10798ab3373e5c7b11</sys_id>
         <sys_mod_count>0</sys_mod_count>
         <sys_updated_by>prasad.n</sys_updated_by>
-        <sys_updated_on>2025-11-07 12:26:37</sys_updated_on>
+        <sys_updated_on>2025-11-14 11:55:12</sys_updated_on>
         <table>var__m_sys_hub_action_output_8c2a1bbd3381fa90798ab3373e5c7b6a</table>
-        <value>{{step[5c1209ed-95d9-46ea-833e-ade8c94b1fad].records}}</value>
+        <value>{{step[5c1209ed-95d9-46ea-833e-ade8c94b1fad].tablename}}</value>
     </sys_element_mapping>
     <sys_element_mapping action="INSERT_OR_UPDATE">
         <field>__action_status__</field>
@@ -1024,7 +2463,7 @@
         <table>var__m_sys_hub_action_output_8c2a1bbd3381fa90798ab3373e5c7b6a</table>
         <value/>
     </sys_element_mapping>
-    <sys_hub_step_instance action="delete_multiple" query="action=8c2a1bbd3381fa90798ab3373e5c7b6a^sys_idNOT IN442a1bbd3381fa90798ab3373e5c7b83"/>
+    <sys_hub_step_instance action="delete_multiple" query="action=8c2a1bbd3381fa90798ab3373e5c7b6a^sys_idNOT IN442a1bbd3381fa90798ab3373e5c7b83,a8265f083359be10798ab3373e5c7bf6,e0269f083359be10798ab3373e5c7b79"/>
     <sys_hub_step_instance action="INSERT_OR_UPDATE">
         <action display_value="Fetch Records from URL Query">8c2a1bbd3381fa90798ab3373e5c7b6a</action>
         <cid>5c1209ed-95d9-46ea-833e-ade8c94b1fad</cid>
@@ -1042,10 +2481,10 @@
         <sys_created_by>prasad.n</sys_created_by>
         <sys_created_on>2025-11-07 12:26:19</sys_created_on>
         <sys_id>442a1bbd3381fa90798ab3373e5c7b83</sys_id>
-        <sys_mod_count>2</sys_mod_count>
+        <sys_mod_count>3</sys_mod_count>
         <sys_scope display_value="DeTrak">9be990512b89f610c692feb2f291bf19</sys_scope>
         <sys_updated_by>prasad.n</sys_updated_by>
-        <sys_updated_on>2025-11-07 12:28:29</sys_updated_on>
+        <sys_updated_on>2025-11-14 11:55:10</sys_updated_on>
     </sys_hub_step_instance>
     <sys_variable_value action="delete_multiple" query="document_key=442a1bbd3381fa90798ab3373e5c7b83"/>
     <sys_variable_value action="INSERT_OR_UPDATE">
@@ -1056,55 +2495,61 @@
         <sys_created_by>prasad.n</sys_created_by>
         <sys_created_on>2025-11-07 12:26:19</sys_created_on>
         <sys_id>802a1bbd3381fa90798ab3373e5c7b9e</sys_id>
-        <sys_mod_count>0</sys_mod_count>
+        <sys_mod_count>1</sys_mod_count>
         <sys_updated_by>prasad.n</sys_updated_by>
-        <sys_updated_on>2025-11-07 12:26:19</sys_updated_on>
+        <sys_updated_on>2025-11-14 11:55:10</sys_updated_on>
         <value>(function execute(inputs, outputs) {&#13;
     try {&#13;
         var inputUrl = inputs.input_url;&#13;
         if (!inputUrl) {&#13;
-            outputs.records = JSON.stringify({ error: "Missing URL input" });&#13;
+            outputs.tablename = "";&#13;
+            outputs.sysid = JSON.stringify({ error: "Missing URL input" });&#13;
             return;&#13;
         }&#13;
 &#13;
-        // Extract table name (between domain and .do)&#13;
-        var tableMatch = inputUrl.match(/\/([^\/]+)\.do/);&#13;
-        var tableName = tableMatch ? tableMatch[1] : "";&#13;
+        // STEP 1: decode twice (URL is double-encoded)&#13;
+        var decoded1 = decodeURIComponent(inputUrl);&#13;
+        var decoded2 = decodeURIComponent(decoded1);&#13;
 &#13;
-        // Extract encoded query (after sysparm_query= and before &amp; or end of string)&#13;
-        var queryMatch = inputUrl.match(/sysparm_query=([^&amp;]*)/);&#13;
-        var encodedQuery = queryMatch ? decodeURIComponent(queryMatch[1]) : "";&#13;
-&#13;
-        if (!tableName) {&#13;
-            outputs.records = JSON.stringify({ error: "Unable to extract table name from URL" });&#13;
+        // STEP 2: Extract table name from *.do&#13;
+        var tableMatch = decoded2.match(/\/([^\/\?]+)\.do/);&#13;
+        if (!tableMatch) {&#13;
+            outputs.tablename = "";&#13;
+            outputs.sysid = JSON.stringify({ error: "Cannot extract table from URL" });&#13;
             return;&#13;
         }&#13;
+&#13;
+        var rawName = tableMatch[1];&#13;
+        var tableName = rawName.replace("_list", "");&#13;
+        outputs.tablename = tableName;&#13;
+&#13;
+        // STEP 3: Try extracting sysparm_query&#13;
+        var queryMatch = decoded2.match(/sysparm_query=([^&amp;]*)/);&#13;
+        var encodedQuery = queryMatch ? queryMatch[1] : "";&#13;
 &#13;
         var gr = new GlideRecord(tableName);&#13;
-        if (encodedQuery)&#13;
-            gr.addEncodedQuery(encodedQuery);&#13;
-        gr.query();&#13;
 &#13;
-        var results = [];&#13;
-        while (gr.next()) {&#13;
-            var obj = {};&#13;
-            var elements = gr.getElements();&#13;
-            for (var i = 0; i &lt; elements.length; i++) {&#13;
-                var field = elements[i];&#13;
-                obj[field.getName()] = field.getDisplayValue();&#13;
-            }&#13;
-            results.push(obj);&#13;
+        // STEP 4: If query exists, apply it; else return ALL records&#13;
+        if (encodedQuery) {&#13;
+            gr.addEncodedQuery(encodedQuery);&#13;
+        } else {&#13;
+            // No query → return all records&#13;
+            gr.addQuery("sys_id", "!=", ""); &#13;
         }&#13;
 &#13;
-        outputs.records = JSON.stringify({&#13;
-            table: tableName,&#13;
-            query: encodedQuery,&#13;
-            count: results.length,&#13;
-            records: results&#13;
-        });&#13;
+        gr.query();&#13;
+&#13;
+        var sysIds = [];&#13;
+        while (gr.next()) {&#13;
+            sysIds.push(gr.getUniqueValue());&#13;
+        }&#13;
+&#13;
+        // STEP 5: Final output&#13;
+        outputs.sysid = JSON.stringify(sysIds);&#13;
 &#13;
     } catch (ex) {&#13;
-        outputs.records = JSON.stringify({ error: ex.message });&#13;
+        outputs.tablename = "";&#13;
+        outputs.sysid = JSON.stringify({ error: ex.message });&#13;
     }&#13;
 })(inputs, outputs);&#13;
 </value>
@@ -1249,12 +2694,12 @@
         <write_roles/>
         <xml_view>false</xml_view>
     </sys_hub_step_ext_input>
-    <sys_hub_step_ext_output action="delete_multiple" query="model=442a1bbd3381fa90798ab3373e5c7b83^sys_idNOT IN442a1bbd3381fa90798ab3373e5c7b94"/>
+    <sys_hub_step_ext_output action="delete_multiple" query="model=442a1bbd3381fa90798ab3373e5c7b83^sys_idNOT IN54265f083359be10798ab3373e5c7b38,9c265f083359be10798ab3373e5c7b3c"/>
     <sys_hub_step_ext_output action="INSERT_OR_UPDATE">
         <active>true</active>
         <array>false</array>
         <array_denormalized>false</array_denormalized>
-        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=string,uiTypeLabel=String,uiUniqueId=049404ce-f689-4db5-93b9-3c0efc9074b2</attributes>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=string,uiTypeLabel=String,uiUniqueId=8c02949d-deb1-4fc4-bb8e-51aed75f8384</attributes>
         <audit>false</audit>
         <calculation><![CDATA[(function calculatedFieldValue(current) {
 
@@ -1278,7 +2723,7 @@
         <dynamic_creation_script/>
         <dynamic_default_value/>
         <dynamic_ref_qual/>
-        <element>records</element>
+        <element>tablename</element>
         <element_reference>false</element_reference>
         <foreign_database/>
         <formula/>
@@ -1287,7 +2732,7 @@
         <help/>
         <hint/>
         <internal_type display_value="String">string</internal_type>
-        <label>records</label>
+        <label>tablename</label>
         <mandatory>false</mandatory>
         <max_length>8000</max_length>
         <model display_value="Script step">442a1bbd3381fa90798ab3373e5c7b83</model>
@@ -1311,8 +2756,8 @@
         <staged>false</staged>
         <sys_class_name>sys_hub_step_ext_output</sys_class_name>
         <sys_created_by>prasad.n</sys_created_by>
-        <sys_created_on>2025-11-07 12:26:19</sys_created_on>
-        <sys_id>442a1bbd3381fa90798ab3373e5c7b94</sys_id>
+        <sys_created_on>2025-11-14 11:55:10</sys_created_on>
+        <sys_id>54265f083359be10798ab3373e5c7b38</sys_id>
         <sys_mod_count>0</sys_mod_count>
         <sys_name/>
         <sys_package/>
@@ -1320,7 +2765,114 @@
         <sys_scope display_value="DeTrak">9be990512b89f610c692feb2f291bf19</sys_scope>
         <sys_update_name/>
         <sys_updated_by>prasad.n</sys_updated_by>
-        <sys_updated_on>2025-11-07 12:26:19</sys_updated_on>
+        <sys_updated_on>2025-11-14 11:55:10</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <u_payload/>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_step_ext_output>
+    <sys_complex_object action="INSERT_OR_UPDATE">
+        <label/>
+        <name>FD18265f08ff59be101f21ff77087b2837</name>
+        <namespace>FlowDesigner</namespace>
+        <scope_name>9be990512b89f610c692feb2f291bf19</scope_name>
+        <serialized_content>{"FlowDesigner:FD18265f08ff59be101f21ff77087b2837":{"$COCollectionField":["String"],"$COCollectionField.$field_facets":{"SimpleMapFacet":"{\"up-shift-collection-level\":\"true\"}"}},"FlowDesigner:FD18265f08ff59be101f21ff77087b2837.$type_facets":{"SimpleMapFacet":"{\"choiceOption\":\"\",\"default_value\":\"\",\"label\":\"sysid\",\"mandatory\":\"false\",\"child_name\":\"sysid_child0\",\"uiUniqueId\":\"e1f25abb-b38c-4ebd-8de1-962bb17fbd92\",\"uiTypeLabel\":\"Array.String\",\"co_type_name\":\"FD18265f08ff59be101f21ff77087b2837\",\"child_label\":\"sysid_child0\",\"child_type_label\":\"String\",\"element_mapping_provider\":\"com.glide.flow_design.action.data.FlowDesignVariableMapper\",\"read_only\":\"false\",\"hint\":\"\",\"uiType\":\"array.string\",\"child_type\":\"string\",\"order\":\"2\",\"max_length\":\"65000\",\"child_uiUniqueId\":\"fe66e8a1-60b0-4748-9820-49dba09763b7\"}"}}</serialized_content>
+        <sys_class_name>sys_complex_object</sys_class_name>
+        <sys_created_by>prasad.n</sys_created_by>
+        <sys_created_on>2025-11-14 11:55:10</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>d8265f083359be10798ab3373e5c7b37</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_overrides/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="DeTrak">9be990512b89f610c692feb2f291bf19</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>prasad.n</sys_updated_by>
+        <sys_updated_on>2025-11-14 11:55:10</sys_updated_on>
+        <type>complex_object_collection</type>
+    </sys_complex_object>
+    <sys_hub_step_ext_output action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>child_label=sysid_child0,child_name=sysid_child0,child_type=string,child_type_label=String,child_uiUniqueId=fe66e8a1-60b0-4748-9820-49dba09763b7,co_type_name=FD18265f08ff59be101f21ff77087b2837,element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=array.string,uiTypeLabel=Array.String,uiUniqueId=e1f25abb-b38c-4ebd-8de1-962bb17fbd92</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>sysid</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="String">string</internal_type>
+        <label>sysid</label>
+        <mandatory>false</mandatory>
+        <max_length>65000</max_length>
+        <model display_value="Script step">442a1bbd3381fa90798ab3373e5c7b83</model>
+        <model_id>442a1bbd3381fa90798ab3373e5c7b83</model_id>
+        <model_table>sys_hub_step_instance</model_table>
+        <name>var__m_sys_hub_step_ext_output_442a1bbd3381fa90798ab3373e5c7b83</name>
+        <next_element/>
+        <order>2</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_step_ext_output</sys_class_name>
+        <sys_created_by>prasad.n</sys_created_by>
+        <sys_created_on>2025-11-14 11:55:10</sys_created_on>
+        <sys_id>9c265f083359be10798ab3373e5c7b3c</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="DeTrak">9be990512b89f610c692feb2f291bf19</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>prasad.n</sys_updated_by>
+        <sys_updated_on>2025-11-14 11:55:10</sys_updated_on>
         <table_reference>false</table_reference>
         <text_index>false</text_index>
         <u_payload/>
@@ -1336,17 +2888,17 @@
     </sys_hub_step_ext_output>
     <sys_hub_input_scripts action="delete_multiple" query="instance=442a1bbd3381fa90798ab3373e5c7b83"/>
     <sys_documentation action="INSERT_OR_UPDATE">
-        <element>records</element>
+        <element>tablename</element>
         <help/>
         <hint/>
-        <label>records</label>
+        <label>tablename</label>
         <language>en</language>
         <name>var__m_sys_hub_step_ext_output_442a1bbd3381fa90798ab3373e5c7b83</name>
         <plural/>
         <sys_class_name>sys_documentation</sys_class_name>
         <sys_created_by>prasad.n</sys_created_by>
-        <sys_created_on>2025-11-07 12:26:19</sys_created_on>
-        <sys_id>c82a1bbd3381fa90798ab3373e5c7b97</sys_id>
+        <sys_created_on>2025-11-14 11:55:10</sys_created_on>
+        <sys_id>50265f083359be10798ab3373e5c7b3c</sys_id>
         <sys_mod_count>0</sys_mod_count>
         <sys_name/>
         <sys_package display_value="DeTrak" source="x_rptp_detrak">9be990512b89f610c692feb2f291bf19</sys_package>
@@ -1354,11 +2906,924 @@
         <sys_scope display_value="DeTrak">9be990512b89f610c692feb2f291bf19</sys_scope>
         <sys_update_name/>
         <sys_updated_by>prasad.n</sys_updated_by>
-        <sys_updated_on>2025-11-07 12:26:19</sys_updated_on>
+        <sys_updated_on>2025-11-14 11:55:10</sys_updated_on>
         <url/>
         <url_target/>
     </sys_documentation>
-    <sys_hub_action_input action="delete_multiple" query="model=8c2a1bbd3381fa90798ab3373e5c7b6a^sys_idNOT IN842a1bbd3381fa90798ab3373e5c7b7a"/>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>sysid</element>
+        <help/>
+        <hint/>
+        <label>sysid</label>
+        <language>en</language>
+        <name>var__m_sys_hub_step_ext_output_442a1bbd3381fa90798ab3373e5c7b83</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>prasad.n</sys_created_by>
+        <sys_created_on>2025-11-14 11:55:10</sys_created_on>
+        <sys_id>98265f083359be10798ab3373e5c7baf</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="DeTrak" source="x_rptp_detrak">9be990512b89f610c692feb2f291bf19</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="DeTrak">9be990512b89f610c692feb2f291bf19</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>prasad.n</sys_updated_by>
+        <sys_updated_on>2025-11-14 11:55:10</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_hub_step_instance action="INSERT_OR_UPDATE">
+        <action display_value="Fetch Records from URL Query">8c2a1bbd3381fa90798ab3373e5c7b6a</action>
+        <cid>33f4f4d7-6fcb-4949-877b-d775d4c7694f</cid>
+        <error_handling_type>1</error_handling_type>
+        <extended_inputs/>
+        <extended_inputs/>
+        <extended_outputs/>
+        <icon/>
+        <inputs/>
+        <label>Look Up </label>
+        <order>2</order>
+        <outputs/>
+        <section/>
+        <step_type display_value="Script">106afb6647032200b4fad7527c9a71e7</step_type>
+        <sys_created_by>prasad.n</sys_created_by>
+        <sys_created_on>2025-11-14 11:55:10</sys_created_on>
+        <sys_id>a8265f083359be10798ab3373e5c7bf6</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_scope display_value="DeTrak">9be990512b89f610c692feb2f291bf19</sys_scope>
+        <sys_updated_by>prasad.n</sys_updated_by>
+        <sys_updated_on>2025-11-14 11:55:11</sys_updated_on>
+    </sys_hub_step_instance>
+    <sys_variable_value action="delete_multiple" query="document_key=a8265f083359be10798ab3373e5c7bf6"/>
+    <sys_variable_value action="INSERT_OR_UPDATE">
+        <document>sys_hub_step_instance</document>
+        <document_key>a8265f083359be10798ab3373e5c7bf6</document_key>
+        <order>600</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>prasad.n</sys_created_by>
+        <sys_created_on>2025-11-14 11:55:11</sys_created_on>
+        <sys_id>24269f083359be10798ab3373e5c7b69</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>prasad.n</sys_updated_by>
+        <sys_updated_on>2025-11-14 11:55:11</sys_updated_on>
+        <value>(function execute(inputs, outputs) {&#13;
+    try {&#13;
+        var tableName = inputs.tablename;&#13;
+        if (!tableName) {&#13;
+            outputs.key = JSON.stringify({ error: "Missing table name" });&#13;
+            return;&#13;
+        }&#13;
+&#13;
+        var gr = new GlideRecord("x_rptp_detrak_key_validation");&#13;
+        gr.addQuery("table.name", tableName);&#13;
+        gr.query();&#13;
+&#13;
+        if (gr.next()) {&#13;
+&#13;
+            var fieldLabel = gr.key.getDisplayValue();  // You said this returns "sync"&#13;
+&#13;
+            // Fetch column_name from sys_dictionary by LABEL + TABLE&#13;
+            var dict = new GlideRecord('sys_dictionary');&#13;
+            dict.addQuery('name', tableName);          // table&#13;
+            dict.addQuery('column_label', fieldLabel); // label&#13;
+            dict.query();&#13;
+&#13;
+            if (dict.next()) {&#13;
+                outputs.key = dict.element.toString();  // &lt;--- REAL column name&#13;
+            } else {&#13;
+                outputs.key = "";&#13;
+            }&#13;
+&#13;
+        } else {&#13;
+            outputs.key = "";&#13;
+        }&#13;
+&#13;
+    } catch (e) {&#13;
+        outputs.key = JSON.stringify({ error: e.message });&#13;
+    }&#13;
+})(inputs, outputs);&#13;
+</value>
+        <variable display_value="Script">71aa7f6647032200b4fad7527c9a719b</variable>
+    </sys_variable_value>
+    <sys_variable_value action="INSERT_OR_UPDATE">
+        <document>sys_hub_step_instance</document>
+        <document_key>a8265f083359be10798ab3373e5c7bf6</document_key>
+        <order>400</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>prasad.n</sys_created_by>
+        <sys_created_on>2025-11-14 11:55:11</sys_created_on>
+        <sys_id>2c269f083359be10798ab3373e5c7b68</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>prasad.n</sys_updated_by>
+        <sys_updated_on>2025-11-14 11:55:11</sys_updated_on>
+        <value>35aa573fd7802200bdbaee5b5e610375</value>
+        <variable display_value="MID Application">f5e56d79b3101300176b051a16a8dce4</variable>
+    </sys_variable_value>
+    <sys_element_mapping action="delete_multiple" query="id=a8265f083359be10798ab3373e5c7bf6"/>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>application</field>
+        <id>a8265f083359be10798ab3373e5c7bf6</id>
+        <sys_created_by>prasad.n</sys_created_by>
+        <sys_created_on>2025-11-14 11:55:11</sys_created_on>
+        <sys_id>e4269f083359be10798ab3373e5c7b68</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>prasad.n</sys_updated_by>
+        <sys_updated_on>2025-11-14 11:55:11</sys_updated_on>
+        <table>var__m_sys_flow_step_definition_input_106afb6647032200b4fad7527c9a71e7</table>
+        <value/>
+    </sys_element_mapping>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>script</field>
+        <id>a8265f083359be10798ab3373e5c7bf6</id>
+        <sys_created_by>prasad.n</sys_created_by>
+        <sys_created_on>2025-11-14 11:55:11</sys_created_on>
+        <sys_id>a8269f083359be10798ab3373e5c7b68</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>prasad.n</sys_updated_by>
+        <sys_updated_on>2025-11-14 11:55:11</sys_updated_on>
+        <table>var__m_sys_flow_step_definition_input_106afb6647032200b4fad7527c9a71e7</table>
+        <value/>
+    </sys_element_mapping>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>tablename</field>
+        <id>a8265f083359be10798ab3373e5c7bf6</id>
+        <sys_created_by>prasad.n</sys_created_by>
+        <sys_created_on>2025-11-14 11:55:11</sys_created_on>
+        <sys_id>6c269f083359be10798ab3373e5c7b69</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>prasad.n</sys_updated_by>
+        <sys_updated_on>2025-11-14 11:55:11</sys_updated_on>
+        <table>var__m_sys_hub_step_ext_input_a8265f083359be10798ab3373e5c7bf6</table>
+        <value>{{step[5c1209ed-95d9-46ea-833e-ade8c94b1fad].tablename}}</value>
+    </sys_element_mapping>
+    <sys_element_mapping action="delete_multiple" query="table=var__m_sys_hub_step_ext_output_a8265f083359be10798ab3373e5c7bf6^id=a8265f083359be10798ab3373e5c7bf6"/>
+    <sys_element_mapping action="delete_multiple" query="table=var__m_sys_flow_step_definition_input_106afb6647032200b4fad7527c9a71e7^id=a8265f083359be10798ab3373e5c7bf6"/>
+    <sys_translated_text action="delete_multiple" query="documentkey=a8265f083359be10798ab3373e5c7bf6"/>
+    <sys_hub_step_ext_input action="delete_multiple" query="model=a8265f083359be10798ab3373e5c7bf6^sys_idNOT IN60265f083359be10798ab3373e5c7bfa"/>
+    <sys_hub_step_ext_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=string,uiTypeLabel=String</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>tablename</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="String">string</internal_type>
+        <label>tablename</label>
+        <mandatory>true</mandatory>
+        <max_length>8000</max_length>
+        <model display_value="Look Up ">a8265f083359be10798ab3373e5c7bf6</model>
+        <model_id>a8265f083359be10798ab3373e5c7bf6</model_id>
+        <model_table>sys_hub_step_instance</model_table>
+        <name>var__m_sys_hub_step_ext_input_a8265f083359be10798ab3373e5c7bf6</name>
+        <next_element/>
+        <order>0</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_step_ext_input</sys_class_name>
+        <sys_created_by>prasad.n</sys_created_by>
+        <sys_created_on>2025-11-14 11:55:11</sys_created_on>
+        <sys_id>60265f083359be10798ab3373e5c7bfa</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="DeTrak">9be990512b89f610c692feb2f291bf19</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>prasad.n</sys_updated_by>
+        <sys_updated_on>2025-11-14 11:55:11</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <u_payload/>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_step_ext_input>
+    <sys_hub_step_ext_output action="delete_multiple" query="model=a8265f083359be10798ab3373e5c7bf6^sys_idNOT INec269f083359be10798ab3373e5c7b17"/>
+    <sys_hub_step_ext_output action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=string,uiTypeLabel=String,uiUniqueId=57568b69-655c-4878-aeb8-4b256b0db9fe</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>key</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="String">string</internal_type>
+        <label>key</label>
+        <mandatory>false</mandatory>
+        <max_length>8000</max_length>
+        <model display_value="Look Up ">a8265f083359be10798ab3373e5c7bf6</model>
+        <model_id>a8265f083359be10798ab3373e5c7bf6</model_id>
+        <model_table>sys_hub_step_instance</model_table>
+        <name>var__m_sys_hub_step_ext_output_a8265f083359be10798ab3373e5c7bf6</name>
+        <next_element/>
+        <order>1</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_step_ext_output</sys_class_name>
+        <sys_created_by>prasad.n</sys_created_by>
+        <sys_created_on>2025-11-14 11:55:11</sys_created_on>
+        <sys_id>ec269f083359be10798ab3373e5c7b17</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="DeTrak">9be990512b89f610c692feb2f291bf19</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>prasad.n</sys_updated_by>
+        <sys_updated_on>2025-11-14 11:55:11</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <u_payload/>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_step_ext_output>
+    <sys_hub_input_scripts action="delete_multiple" query="instance=a8265f083359be10798ab3373e5c7bf6"/>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>key</element>
+        <help/>
+        <hint/>
+        <label>key</label>
+        <language>en</language>
+        <name>var__m_sys_hub_step_ext_output_a8265f083359be10798ab3373e5c7bf6</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>prasad.n</sys_created_by>
+        <sys_created_on>2025-11-14 11:55:11</sys_created_on>
+        <sys_id>60269f083359be10798ab3373e5c7b1b</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="DeTrak" source="x_rptp_detrak">9be990512b89f610c692feb2f291bf19</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="DeTrak">9be990512b89f610c692feb2f291bf19</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>prasad.n</sys_updated_by>
+        <sys_updated_on>2025-11-14 11:55:11</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_hub_step_instance action="INSERT_OR_UPDATE">
+        <action display_value="Fetch Records from URL Query">8c2a1bbd3381fa90798ab3373e5c7b6a</action>
+        <cid>66f9140c-f47b-4d13-9ed4-d2f8a1860021</cid>
+        <error_handling_type>1</error_handling_type>
+        <extended_inputs/>
+        <extended_inputs/>
+        <extended_outputs/>
+        <icon/>
+        <inputs/>
+        <label>Update Records using sysID</label>
+        <order>3</order>
+        <outputs/>
+        <section/>
+        <step_type display_value="Script">106afb6647032200b4fad7527c9a71e7</step_type>
+        <sys_created_by>prasad.n</sys_created_by>
+        <sys_created_on>2025-11-14 11:55:11</sys_created_on>
+        <sys_id>e0269f083359be10798ab3373e5c7b79</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_scope display_value="DeTrak">9be990512b89f610c692feb2f291bf19</sys_scope>
+        <sys_updated_by>prasad.n</sys_updated_by>
+        <sys_updated_on>2025-11-14 11:55:11</sys_updated_on>
+    </sys_hub_step_instance>
+    <sys_variable_value action="delete_multiple" query="document_key=e0269f083359be10798ab3373e5c7b79"/>
+    <sys_variable_value action="INSERT_OR_UPDATE">
+        <document>sys_hub_step_instance</document>
+        <document_key>e0269f083359be10798ab3373e5c7b79</document_key>
+        <order>400</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>prasad.n</sys_created_by>
+        <sys_created_on>2025-11-14 11:55:11</sys_created_on>
+        <sys_id>20269f083359be10798ab3373e5c7bbf</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>prasad.n</sys_updated_by>
+        <sys_updated_on>2025-11-14 11:55:11</sys_updated_on>
+        <value>35aa573fd7802200bdbaee5b5e610375</value>
+        <variable display_value="MID Application">f5e56d79b3101300176b051a16a8dce4</variable>
+    </sys_variable_value>
+    <sys_variable_value action="INSERT_OR_UPDATE">
+        <document>sys_hub_step_instance</document>
+        <document_key>e0269f083359be10798ab3373e5c7b79</document_key>
+        <order>600</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>prasad.n</sys_created_by>
+        <sys_created_on>2025-11-14 11:55:11</sys_created_on>
+        <sys_id>e0269f083359be10798ab3373e5c7bbf</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>prasad.n</sys_updated_by>
+        <sys_updated_on>2025-11-14 11:55:11</sys_updated_on>
+        <value>(function execute(inputs, outputs) {&#13;
+    try {&#13;
+        var tableName = inputs.tablename;&#13;
+        var sysIdList = inputs.sysid;&#13;
+        var keyField = inputs.key;&#13;
+&#13;
+        if (!tableName || !sysIdList || !keyField) {&#13;
+            outputs.status = JSON.stringify({&#13;
+                error: "Missing required inputs: tablename, sysid, key"&#13;
+            });&#13;
+            return;&#13;
+        }&#13;
+&#13;
+        // Convert sysIdList from JSON string → array&#13;
+        if (typeof sysIdList === "string") {&#13;
+            try {&#13;
+                sysIdList = JSON.parse(sysIdList);&#13;
+            } catch (err) {&#13;
+                sysIdList = [sysIdList];&#13;
+            }&#13;
+        }&#13;
+&#13;
+        var updated = [];&#13;
+        var notFound = [];&#13;
+        var fieldMissing = [];&#13;
+&#13;
+        for (var i = 0; i &lt; sysIdList.length; i++) {&#13;
+            var sysid = sysIdList[i];&#13;
+            var gr = new GlideRecord(tableName);&#13;
+&#13;
+            if (gr.get(sysid)) {&#13;
+&#13;
+                // Check if Boolean field exists&#13;
+                if (!gr.isValidField(keyField)) {&#13;
+                    fieldMissing.push(keyField);&#13;
+                    continue;&#13;
+                }&#13;
+&#13;
+                // PROPER BOOLEAN VALUE&#13;
+                gr.setValue(keyField, true);&#13;
+&#13;
+                var updateSysId = gr.update();&#13;
+&#13;
+                if (updateSysId) {&#13;
+                    updated.push(sysid);&#13;
+                } else {&#13;
+                    notFound.push(sysid);&#13;
+                }&#13;
+&#13;
+            } else {&#13;
+                notFound.push(sysid);&#13;
+            }&#13;
+        }&#13;
+&#13;
+        outputs.updated_records = JSON.stringify(updated);&#13;
+        outputs.not_found = JSON.stringify(notFound);&#13;
+        outputs.missing_field = JSON.stringify(fieldMissing);&#13;
+&#13;
+        outputs.status = JSON.stringify({&#13;
+            "Step Status": {&#13;
+                "code": 0,&#13;
+                "message": "Success"&#13;
+            }&#13;
+        });&#13;
+&#13;
+    } catch (e) {&#13;
+        outputs.status = JSON.stringify({ error: e.message });&#13;
+    }&#13;
+})(inputs, outputs);&#13;
+</value>
+        <variable display_value="Script">71aa7f6647032200b4fad7527c9a719b</variable>
+    </sys_variable_value>
+    <sys_element_mapping action="delete_multiple" query="id=e0269f083359be10798ab3373e5c7b79"/>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>application</field>
+        <id>e0269f083359be10798ab3373e5c7b79</id>
+        <sys_created_by>prasad.n</sys_created_by>
+        <sys_created_on>2025-11-14 11:55:11</sys_created_on>
+        <sys_id>e8269f083359be10798ab3373e5c7bbe</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>prasad.n</sys_updated_by>
+        <sys_updated_on>2025-11-14 11:55:11</sys_updated_on>
+        <table>var__m_sys_flow_step_definition_input_106afb6647032200b4fad7527c9a71e7</table>
+        <value/>
+    </sys_element_mapping>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>key</field>
+        <id>e0269f083359be10798ab3373e5c7b79</id>
+        <sys_created_by>prasad.n</sys_created_by>
+        <sys_created_on>2025-11-14 11:55:11</sys_created_on>
+        <sys_id>a0269f083359be10798ab3373e5c7bc0</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>prasad.n</sys_updated_by>
+        <sys_updated_on>2025-11-14 11:55:11</sys_updated_on>
+        <table>var__m_sys_hub_step_ext_input_e0269f083359be10798ab3373e5c7b79</table>
+        <value>{{step[33f4f4d7-6fcb-4949-877b-d775d4c7694f].key}}</value>
+    </sys_element_mapping>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>script</field>
+        <id>e0269f083359be10798ab3373e5c7b79</id>
+        <sys_created_by>prasad.n</sys_created_by>
+        <sys_created_on>2025-11-14 11:55:11</sys_created_on>
+        <sys_id>ac269f083359be10798ab3373e5c7bbe</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>prasad.n</sys_updated_by>
+        <sys_updated_on>2025-11-14 11:55:11</sys_updated_on>
+        <table>var__m_sys_flow_step_definition_input_106afb6647032200b4fad7527c9a71e7</table>
+        <value/>
+    </sys_element_mapping>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>sysid</field>
+        <id>e0269f083359be10798ab3373e5c7b79</id>
+        <sys_created_by>prasad.n</sys_created_by>
+        <sys_created_on>2025-11-14 11:55:11</sys_created_on>
+        <sys_id>ec269f083359be10798ab3373e5c7bbf</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>prasad.n</sys_updated_by>
+        <sys_updated_on>2025-11-14 11:55:11</sys_updated_on>
+        <table>var__m_sys_hub_step_ext_input_e0269f083359be10798ab3373e5c7b79</table>
+        <value>{{step[5c1209ed-95d9-46ea-833e-ade8c94b1fad].sysid}}</value>
+    </sys_element_mapping>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>tablename</field>
+        <id>e0269f083359be10798ab3373e5c7b79</id>
+        <sys_created_by>prasad.n</sys_created_by>
+        <sys_created_on>2025-11-14 11:55:11</sys_created_on>
+        <sys_id>2c269f083359be10798ab3373e5c7bbf</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>prasad.n</sys_updated_by>
+        <sys_updated_on>2025-11-14 11:55:11</sys_updated_on>
+        <table>var__m_sys_hub_step_ext_input_e0269f083359be10798ab3373e5c7b79</table>
+        <value>{{step[5c1209ed-95d9-46ea-833e-ade8c94b1fad].tablename}}</value>
+    </sys_element_mapping>
+    <sys_element_mapping action="delete_multiple" query="table=var__m_sys_hub_step_ext_output_e0269f083359be10798ab3373e5c7b79^id=e0269f083359be10798ab3373e5c7b79"/>
+    <sys_element_mapping action="delete_multiple" query="table=var__m_sys_flow_step_definition_input_106afb6647032200b4fad7527c9a71e7^id=e0269f083359be10798ab3373e5c7b79"/>
+    <sys_translated_text action="delete_multiple" query="documentkey=e0269f083359be10798ab3373e5c7b79"/>
+    <sys_hub_step_ext_input action="delete_multiple" query="model=e0269f083359be10798ab3373e5c7b79^sys_idNOT INa0269f083359be10798ab3373e5c7b90,a4269f083359be10798ab3373e5c7b7c,e4269f083359be10798ab3373e5c7b80"/>
+    <sys_hub_step_ext_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=string,uiTypeLabel=String</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>key</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="String">string</internal_type>
+        <label>key</label>
+        <mandatory>true</mandatory>
+        <max_length>8000</max_length>
+        <model display_value="Update Records using sysID">e0269f083359be10798ab3373e5c7b79</model>
+        <model_id>e0269f083359be10798ab3373e5c7b79</model_id>
+        <model_table>sys_hub_step_instance</model_table>
+        <name>var__m_sys_hub_step_ext_input_e0269f083359be10798ab3373e5c7b79</name>
+        <next_element/>
+        <order>200</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_step_ext_input</sys_class_name>
+        <sys_created_by>prasad.n</sys_created_by>
+        <sys_created_on>2025-11-14 11:55:11</sys_created_on>
+        <sys_id>a0269f083359be10798ab3373e5c7b90</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="DeTrak">9be990512b89f610c692feb2f291bf19</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>prasad.n</sys_updated_by>
+        <sys_updated_on>2025-11-14 11:55:11</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <u_payload/>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_step_ext_input>
+    <sys_hub_step_ext_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=string,uiTypeLabel=String</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>tablename</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="String">string</internal_type>
+        <label>tablename</label>
+        <mandatory>true</mandatory>
+        <max_length>8000</max_length>
+        <model display_value="Update Records using sysID">e0269f083359be10798ab3373e5c7b79</model>
+        <model_id>e0269f083359be10798ab3373e5c7b79</model_id>
+        <model_table>sys_hub_step_instance</model_table>
+        <name>var__m_sys_hub_step_ext_input_e0269f083359be10798ab3373e5c7b79</name>
+        <next_element/>
+        <order>0</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_step_ext_input</sys_class_name>
+        <sys_created_by>prasad.n</sys_created_by>
+        <sys_created_on>2025-11-14 11:55:11</sys_created_on>
+        <sys_id>a4269f083359be10798ab3373e5c7b7c</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="DeTrak">9be990512b89f610c692feb2f291bf19</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>prasad.n</sys_updated_by>
+        <sys_updated_on>2025-11-14 11:55:11</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <u_payload/>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_step_ext_input>
+    <sys_hub_step_ext_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=string,uiTypeLabel=String</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>sysid</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="String">string</internal_type>
+        <label>sysid</label>
+        <mandatory>true</mandatory>
+        <max_length>8000</max_length>
+        <model display_value="Update Records using sysID">e0269f083359be10798ab3373e5c7b79</model>
+        <model_id>e0269f083359be10798ab3373e5c7b79</model_id>
+        <model_table>sys_hub_step_instance</model_table>
+        <name>var__m_sys_hub_step_ext_input_e0269f083359be10798ab3373e5c7b79</name>
+        <next_element/>
+        <order>100</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_step_ext_input</sys_class_name>
+        <sys_created_by>prasad.n</sys_created_by>
+        <sys_created_on>2025-11-14 11:55:11</sys_created_on>
+        <sys_id>e4269f083359be10798ab3373e5c7b80</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="DeTrak">9be990512b89f610c692feb2f291bf19</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>prasad.n</sys_updated_by>
+        <sys_updated_on>2025-11-14 11:55:11</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <u_payload/>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_step_ext_input>
+    <sys_hub_step_ext_output action="delete_multiple" query="model=e0269f083359be10798ab3373e5c7b79^sys_idNOT INe4269f083359be10798ab3373e5c7b94"/>
+    <sys_complex_object action="INSERT_OR_UPDATE">
+        <label/>
+        <name>FDa8269f089d59be10fcc050dbc9a74e93</name>
+        <namespace>FlowDesigner</namespace>
+        <scope_name>9be990512b89f610c692feb2f291bf19</scope_name>
+        <serialized_content>{"FlowDesigner:FDa8269f089d59be10fcc050dbc9a74e93":{"$COCollectionField":["String"],"$COCollectionField.$field_facets":{"SimpleMapFacet":"{\"up-shift-collection-level\":\"true\"}"}},"FlowDesigner:FDa8269f089d59be10fcc050dbc9a74e93.$type_facets":{"SimpleMapFacet":"{\"choiceOption\":\"\",\"default_value\":\"\",\"label\":\"status\",\"mandatory\":\"false\",\"child_name\":\"status_child0\",\"uiUniqueId\":\"7fafc8a3-c6a4-4a58-9450-7cf438941ba2\",\"uiTypeLabel\":\"Array.String\",\"co_type_name\":\"FDa8269f089d59be10fcc050dbc9a74e93\",\"child_label\":\"status_child0\",\"child_type_label\":\"String\",\"element_mapping_provider\":\"com.glide.flow_design.action.data.FlowDesignVariableMapper\",\"read_only\":\"false\",\"hint\":\"\",\"uiType\":\"array.string\",\"child_type\":\"string\",\"order\":\"1\",\"max_length\":\"65000\",\"child_uiUniqueId\":\"8a67dcdb-e415-410a-8978-1fd49780caab\"}"}}</serialized_content>
+        <sys_class_name>sys_complex_object</sys_class_name>
+        <sys_created_by>prasad.n</sys_created_by>
+        <sys_created_on>2025-11-14 11:55:11</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>6c269f083359be10798ab3373e5c7b93</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_overrides/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="DeTrak">9be990512b89f610c692feb2f291bf19</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>prasad.n</sys_updated_by>
+        <sys_updated_on>2025-11-14 11:55:11</sys_updated_on>
+        <type>complex_object_collection</type>
+    </sys_complex_object>
+    <sys_hub_step_ext_output action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>child_label=status_child0,child_name=status_child0,child_type=string,child_type_label=String,child_uiUniqueId=8a67dcdb-e415-410a-8978-1fd49780caab,co_type_name=FDa8269f089d59be10fcc050dbc9a74e93,element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=array.string,uiTypeLabel=Array.String,uiUniqueId=7fafc8a3-c6a4-4a58-9450-7cf438941ba2</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>status</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="String">string</internal_type>
+        <label>status</label>
+        <mandatory>false</mandatory>
+        <max_length>65000</max_length>
+        <model display_value="Update Records using sysID">e0269f083359be10798ab3373e5c7b79</model>
+        <model_id>e0269f083359be10798ab3373e5c7b79</model_id>
+        <model_table>sys_hub_step_instance</model_table>
+        <name>var__m_sys_hub_step_ext_output_e0269f083359be10798ab3373e5c7b79</name>
+        <next_element/>
+        <order>1</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_step_ext_output</sys_class_name>
+        <sys_created_by>prasad.n</sys_created_by>
+        <sys_created_on>2025-11-14 11:55:11</sys_created_on>
+        <sys_id>e4269f083359be10798ab3373e5c7b94</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="DeTrak">9be990512b89f610c692feb2f291bf19</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>prasad.n</sys_updated_by>
+        <sys_updated_on>2025-11-14 11:55:11</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <u_payload/>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_step_ext_output>
+    <sys_hub_input_scripts action="delete_multiple" query="instance=e0269f083359be10798ab3373e5c7b79"/>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>status</element>
+        <help/>
+        <hint/>
+        <label>status</label>
+        <language>en</language>
+        <name>var__m_sys_hub_step_ext_output_e0269f083359be10798ab3373e5c7b79</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>prasad.n</sys_created_by>
+        <sys_created_on>2025-11-14 11:55:11</sys_created_on>
+        <sys_id>20269f083359be10798ab3373e5c7b98</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="DeTrak" source="x_rptp_detrak">9be990512b89f610c692feb2f291bf19</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="DeTrak">9be990512b89f610c692feb2f291bf19</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>prasad.n</sys_updated_by>
+        <sys_updated_on>2025-11-14 11:55:11</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_hub_action_input action="delete_multiple" query="model=8c2a1bbd3381fa90798ab3373e5c7b6a^sys_idNOT IN842a1bbd3381fa90798ab3373e5c7b7a,d8261f083359be10798ab3373e5c7bdb"/>
     <sys_hub_action_input action="INSERT_OR_UPDATE">
         <active>true</active>
         <array>false</array>
@@ -1444,7 +3909,203 @@
         <xml_view>false</xml_view>
     </sys_hub_action_input>
     <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=842a1bbd3381fa90798ab3373e5c7b7a"/>
-    <sys_hub_action_output action="delete_multiple" query="model=8c2a1bbd3381fa90798ab3373e5c7b6a^sys_idNOT IN542a1bbd3381fa90798ab3373e5c7bb2,582a1bbd3381fa90798ab3373e5c7bad,a43a5fbd3381fa90798ab3373e5c7b87"/>
+    <sys_complex_object action="INSERT_OR_UPDATE">
+        <label/>
+        <name>FDcc261f088e59be10102078a387ab86d8</name>
+        <namespace>FlowDesigner</namespace>
+        <scope_name>9be990512b89f610c692feb2f291bf19</scope_name>
+        <serialized_content>{"FlowDesigner:FDcc261f088e59be10102078a387ab86d8":{"$COCollectionField":["String"],"$COCollectionField.$field_facets":{"SimpleMapFacet":"{\"up-shift-collection-level\":\"true\"}"}},"FlowDesigner:FDcc261f088e59be10102078a387ab86d8.$type_facets":{"SimpleMapFacet":"{\"choiceOption\":\"\",\"default_value\":\"\",\"label\":\"variable\",\"mandatory\":\"false\",\"child_name\":\"variable_child0\",\"uiUniqueId\":\"1f6ebf74-91a6-4441-9750-ad4a3fca44fc\",\"uiTypeLabel\":\"Array.String\",\"co_type_name\":\"FDcc261f088e59be10102078a387ab86d8\",\"child_label\":\"variable_child0\",\"child_type_label\":\"String\",\"element_mapping_provider\":\"com.glide.flow_design.action.data.FlowDesignVariableMapper\",\"read_only\":\"false\",\"hint\":\"\",\"uiType\":\"array.string\",\"child_type\":\"string\",\"order\":\"2\",\"max_length\":\"65000\",\"child_uiUniqueId\":\"b15dc8c3-7192-47ac-a9b6-ed1ad5681d3d\"}"}}</serialized_content>
+        <sys_class_name>sys_complex_object</sys_class_name>
+        <sys_created_by>prasad.n</sys_created_by>
+        <sys_created_on>2025-11-14 11:55:09</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>80261f083359be10798ab3373e5c7bd9</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_overrides/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="DeTrak">9be990512b89f610c692feb2f291bf19</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>prasad.n</sys_updated_by>
+        <sys_updated_on>2025-11-14 11:55:09</sys_updated_on>
+        <type>complex_object_collection</type>
+    </sys_complex_object>
+    <sys_hub_action_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>child_label=variable_child0,child_name=variable_child0,child_type=string,child_type_label=String,child_uiUniqueId=b15dc8c3-7192-47ac-a9b6-ed1ad5681d3d,co_type_name=FDcc261f088e59be10102078a387ab86d8,element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=array.string,uiTypeLabel=Array.String,uiUniqueId=1f6ebf74-91a6-4441-9750-ad4a3fca44fc</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>variable</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="String">string</internal_type>
+        <label>variable</label>
+        <mandatory>false</mandatory>
+        <max_length>65000</max_length>
+        <model display_value="Fetch Records from URL Query">8c2a1bbd3381fa90798ab3373e5c7b6a</model>
+        <model_id>8c2a1bbd3381fa90798ab3373e5c7b6a</model_id>
+        <model_table>sys_hub_action_type_snapshot</model_table>
+        <name>var__m_sys_hub_action_input_8c2a1bbd3381fa90798ab3373e5c7b6a</name>
+        <next_element/>
+        <order>2</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_action_input</sys_class_name>
+        <sys_created_by>prasad.n</sys_created_by>
+        <sys_created_on>2025-11-14 11:55:09</sys_created_on>
+        <sys_id>d8261f083359be10798ab3373e5c7bdb</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="DeTrak">9be990512b89f610c692feb2f291bf19</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>prasad.n</sys_updated_by>
+        <sys_updated_on>2025-11-14 11:55:09</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <u_payload/>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_action_input>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=d8261f083359be10798ab3373e5c7bdb"/>
+    <sys_hub_action_output action="delete_multiple" query="model=8c2a1bbd3381fa90798ab3373e5c7b6a^sys_idNOT IN2c269f083359be10798ab3373e5c7bd1,542a1bbd3381fa90798ab3373e5c7bb2,582a1bbd3381fa90798ab3373e5c7bad,a43a5fbd3381fa90798ab3373e5c7b87,a8269f083359be10798ab3373e5c7bd8"/>
+    <sys_hub_action_output action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,pwd2droppable=true,uiType=string,uiTypeLabel=String,uiUniqueId=5001c820-46c2-4987-bb7e-b55f1f6808d7</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>tablename</element>
+        <element_prototype/>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_link/>
+        <internal_type display_value="String">string</internal_type>
+        <label>tablename</label>
+        <mandatory>false</mandatory>
+        <max_length>8000</max_length>
+        <model display_value="Fetch Records from URL Query">8c2a1bbd3381fa90798ab3373e5c7b6a</model>
+        <model_id>8c2a1bbd3381fa90798ab3373e5c7b6a</model_id>
+        <model_table>sys_hub_action_type_snapshot</model_table>
+        <name>var__m_sys_hub_action_output_8c2a1bbd3381fa90798ab3373e5c7b6a</name>
+        <next_element/>
+        <order>2</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_action_output</sys_class_name>
+        <sys_created_by>prasad.n</sys_created_by>
+        <sys_created_on>2025-11-14 11:55:11</sys_created_on>
+        <sys_id>2c269f083359be10798ab3373e5c7bd1</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="DeTrak">9be990512b89f610c692feb2f291bf19</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>prasad.n</sys_updated_by>
+        <sys_updated_on>2025-11-14 11:55:11</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <u_payload/>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_action_output>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=2c269f083359be10798ab3373e5c7bd1"/>
+    <sys_hub_input_scripts action="delete_multiple" query="instance=2c269f083359be10798ab3373e5c7bd1"/>
     <sys_hub_action_output action="INSERT_OR_UPDATE">
         <active>true</active>
         <array>false</array>
@@ -1492,7 +4153,7 @@
         <model_table>sys_hub_action_type_snapshot</model_table>
         <name>var__m_sys_hub_action_output_8c2a1bbd3381fa90798ab3373e5c7b6a</name>
         <next_element/>
-        <order>3</order>
+        <order>5</order>
         <primary>false</primary>
         <read_only>false</read_only>
         <read_roles/>
@@ -1510,14 +4171,14 @@
         <sys_created_by>prasad.n</sys_created_by>
         <sys_created_on>2025-11-07 12:26:19</sys_created_on>
         <sys_id>542a1bbd3381fa90798ab3373e5c7bb2</sys_id>
-        <sys_mod_count>5</sys_mod_count>
+        <sys_mod_count>7</sys_mod_count>
         <sys_name/>
         <sys_package/>
         <sys_policy/>
         <sys_scope display_value="DeTrak">9be990512b89f610c692feb2f291bf19</sys_scope>
         <sys_update_name/>
         <sys_updated_by>prasad.n</sys_updated_by>
-        <sys_updated_on>2025-11-07 12:28:29</sys_updated_on>
+        <sys_updated_on>2025-11-14 11:55:12</sys_updated_on>
         <table_reference>false</table_reference>
         <text_index>false</text_index>
         <u_payload/>
@@ -1580,7 +4241,7 @@
         <model_table>sys_hub_action_type_snapshot</model_table>
         <name>var__m_sys_hub_action_output_8c2a1bbd3381fa90798ab3373e5c7b6a</name>
         <next_element/>
-        <order>2</order>
+        <order>3</order>
         <primary>false</primary>
         <read_only>false</read_only>
         <read_roles/>
@@ -1598,14 +4259,14 @@
         <sys_created_by>prasad.n</sys_created_by>
         <sys_created_on>2025-11-07 12:26:19</sys_created_on>
         <sys_id>582a1bbd3381fa90798ab3373e5c7bad</sys_id>
-        <sys_mod_count>1</sys_mod_count>
+        <sys_mod_count>2</sys_mod_count>
         <sys_name/>
         <sys_package/>
         <sys_policy/>
         <sys_scope display_value="DeTrak">9be990512b89f610c692feb2f291bf19</sys_scope>
         <sys_update_name/>
         <sys_updated_by>prasad.n</sys_updated_by>
-        <sys_updated_on>2025-11-07 12:26:37</sys_updated_on>
+        <sys_updated_on>2025-11-14 11:55:11</sys_updated_on>
         <table_reference>false</table_reference>
         <text_index>false</text_index>
         <u_payload/>
@@ -1709,6 +4370,94 @@
     </sys_hub_action_output>
     <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=a43a5fbd3381fa90798ab3373e5c7b87"/>
     <sys_hub_input_scripts action="delete_multiple" query="instance=a43a5fbd3381fa90798ab3373e5c7b87"/>
+    <sys_hub_action_output action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,pwd2droppable=true,uiType=string,uiTypeLabel=String,uiUniqueId=6359639f-0cd7-40b0-83fe-c1e564d98570</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>key</element>
+        <element_prototype/>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_link/>
+        <internal_type display_value="String">string</internal_type>
+        <label>key</label>
+        <mandatory>false</mandatory>
+        <max_length>8000</max_length>
+        <model display_value="Fetch Records from URL Query">8c2a1bbd3381fa90798ab3373e5c7b6a</model>
+        <model_id>8c2a1bbd3381fa90798ab3373e5c7b6a</model_id>
+        <model_table>sys_hub_action_type_snapshot</model_table>
+        <name>var__m_sys_hub_action_output_8c2a1bbd3381fa90798ab3373e5c7b6a</name>
+        <next_element/>
+        <order>4</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_action_output</sys_class_name>
+        <sys_created_by>prasad.n</sys_created_by>
+        <sys_created_on>2025-11-14 11:55:11</sys_created_on>
+        <sys_id>a8269f083359be10798ab3373e5c7bd8</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="DeTrak">9be990512b89f610c692feb2f291bf19</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>prasad.n</sys_updated_by>
+        <sys_updated_on>2025-11-14 11:55:11</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <u_payload/>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_action_output>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=a8269f083359be10798ab3373e5c7bd8"/>
+    <sys_hub_input_scripts action="delete_multiple" query="instance=a8269f083359be10798ab3373e5c7bd8"/>
     <sys_hub_pill_compound action="delete_multiple" query="attached_to=8c2a1bbd3381fa90798ab3373e5c7b6a"/>
     <sys_hub_action_status_metadata action="delete_multiple" query="action_type_id=8c2a1bbd3381fa90798ab3373e5c7b6a^sys_idNOT IN9c2a1bbd3381fa90798ab3373e5c7bbd"/>
     <sys_hub_action_status_metadata action="INSERT_OR_UPDATE">
@@ -1744,6 +4493,29 @@
         <url/>
         <url_target/>
     </sys_documentation>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>variable</element>
+        <help/>
+        <hint/>
+        <label>variable</label>
+        <language>en</language>
+        <name>var__m_sys_hub_action_input_8c2a1bbd3381fa90798ab3373e5c7b6a</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>prasad.n</sys_created_by>
+        <sys_created_on>2025-11-14 11:55:10</sys_created_on>
+        <sys_id>dc265f083359be10798ab3373e5c7b04</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="DeTrak" source="x_rptp_detrak">9be990512b89f610c692feb2f291bf19</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="DeTrak">9be990512b89f610c692feb2f291bf19</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>prasad.n</sys_updated_by>
+        <sys_updated_on>2025-11-14 11:55:10</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
     <sys_choice action="delete_multiple" query="name=var__m_sys_hub_action_input_8c2a1bbd3381fa90798ab3373e5c7b6a"/>
     <sys_documentation action="INSERT_OR_UPDATE">
         <element>__action_status__</element>
@@ -1765,6 +4537,29 @@
         <sys_update_name/>
         <sys_updated_by>prasad.n</sys_updated_by>
         <sys_updated_on>2025-11-07 12:26:19</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>key</element>
+        <help/>
+        <hint/>
+        <label>key</label>
+        <language>en</language>
+        <name>var__m_sys_hub_action_output_8c2a1bbd3381fa90798ab3373e5c7b6a</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>prasad.n</sys_created_by>
+        <sys_created_on>2025-11-14 11:55:12</sys_created_on>
+        <sys_id>34269f083359be10798ab3373e5c7be8</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="DeTrak" source="x_rptp_detrak">9be990512b89f610c692feb2f291bf19</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="DeTrak">9be990512b89f610c692feb2f291bf19</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>prasad.n</sys_updated_by>
+        <sys_updated_on>2025-11-14 11:55:12</sys_updated_on>
         <url/>
         <url_target/>
     </sys_documentation>
@@ -1814,10 +4609,33 @@
         <url/>
         <url_target/>
     </sys_documentation>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>tablename</element>
+        <help/>
+        <hint/>
+        <label>tablename</label>
+        <language>en</language>
+        <name>var__m_sys_hub_action_output_8c2a1bbd3381fa90798ab3373e5c7b6a</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>prasad.n</sys_created_by>
+        <sys_created_on>2025-11-14 11:55:11</sys_created_on>
+        <sys_id>ec269f083359be10798ab3373e5c7bd4</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="DeTrak" source="x_rptp_detrak">9be990512b89f610c692feb2f291bf19</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="DeTrak">9be990512b89f610c692feb2f291bf19</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>prasad.n</sys_updated_by>
+        <sys_updated_on>2025-11-14 11:55:11</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
     <sys_choice action="delete_multiple" query="name=var__m_sys_hub_action_output_8c2a1bbd3381fa90798ab3373e5c7b6a"/>
     <sys_hub_action_type_definition action="UPDATE">
         <sys_id>4fb917b93381fa90798ab3373e5c7b0b</sys_id>
         <latest_snapshot>8c2a1bbd3381fa90798ab3373e5c7b6a</latest_snapshot>
-        <compiler_build>glide-yokohama-12-18-2024__patch7-hotfix2-09-18-2025_09-21-2025_1435.zip</compiler_build>
+        <compiler_build>glide-yokohama-12-18-2024__patch7-hotfix2a-09-24-2025_10-07-2025_2003.zip</compiler_build>
     </sys_hub_action_type_definition>
 </record_update>

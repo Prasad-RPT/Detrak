@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element db_object_id="22e9b1322bc5f210c692feb2f291bf99" label="Flow Log" max_length="40" name="x_rptp_detrak_flow_log" type="collection">
+        <element label="DeploymentID" max_length="100" name="deploymentid" type="string"/>
+        <element label="Response" max_length="100" name="response" type="string"/>
+        <element label="StatusCode" max_length="100" name="statuscode" type="integer"/>
+        <element label="UpdateSet SysID" max_length="100" name="updateset_sysid" type="string"/>
+    </element>
+</database>

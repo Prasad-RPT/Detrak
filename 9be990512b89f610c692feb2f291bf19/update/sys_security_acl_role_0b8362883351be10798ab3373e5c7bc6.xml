@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_security_acl_role">
+    <sys_security_acl_role action="INSERT_OR_UPDATE">
+        <sys_class_name>sys_security_acl_role</sys_class_name>
+        <sys_created_by>prasad.n</sys_created_by>
+        <sys_created_on>2025-11-14 08:14:10</sys_created_on>
+        <sys_id>0b8362883351be10798ab3373e5c7bc6</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>x_rptp_detrak_test_table.x_rptp_detrak.test_table_user</sys_name>
+        <sys_package display_value="DeTrak" source="x_rptp_detrak">9be990512b89f610c692feb2f291bf19</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="DeTrak">9be990512b89f610c692feb2f291bf19</sys_scope>
+        <sys_security_acl display_value="x_rptp_detrak_test_table">8f8362883351be10798ab3373e5c7bbd</sys_security_acl>
+        <sys_update_name>sys_security_acl_role_0b8362883351be10798ab3373e5c7bc6</sys_update_name>
+        <sys_updated_by>prasad.n</sys_updated_by>
+        <sys_updated_on>2025-11-14 08:14:10</sys_updated_on>
+        <sys_user_role display_value="x_rptp_detrak.test_table_user" name="x_rptp_detrak.test_table_user">a1732e483351be10798ab3373e5c7b6c</sys_user_role>
+    </sys_security_acl_role>
+</record_update>
